@@ -1,5 +1,5 @@
 :root {
-    /* DESIGN SYSTEM */
+    /* design system */
 
     /* farver */
     --color-purewhite: #ffffff;
@@ -58,7 +58,7 @@
 
 
 body {
-    /* Generel styling af siden */
+    /* generel styling af siden */
     background-color: var(--color-backgroundwhite);
     margin: 0;
 
@@ -148,15 +148,53 @@ body {
 .burger-icon {
     width: 38px;
 }
-
 .search-icon {
     width: 34px;
 }
-
 .profile-icon {
     width: 26px;
 }
-
 .basket-icon {
     width: 28px;
+}
+
+
+/* hero sektion */
+.hero {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    align-items: center;
+    gap: 6px;
+    padding: 36px 108px 90px 156px;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    transform: scale(1.2); /* forstørre billedet uden at skabe overflow */
+}
+
+.hero-intro {
+    margin: 0;
+    font-size: 20px;
+    font-family: var(--font-body);
+    font-weight: lighter;
+    opacity: 0.75;
+}
+
+.hero-text h1 {
+    margin: 0;
+    font-size: 52px;
+    font-family: var(--font-heading);
+    font-weight: lighter;
+}
+
+.hero-description {
+    font-size: 24px;
+    line-height: 1.6;
+    margin-top: 28px;
+    margin-bottom: 42px;
+    font-family: var(--font-body);
+    font-weight: lighter;
+    opacity: 0.75;
 }
