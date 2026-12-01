@@ -116,3 +116,47 @@ body {
     width: auto;
 }
 
+
+.topmenu {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    padding: 28px 52px;
+}
+
+.menu-group {
+    justify-self: start;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-family: var(--font-heading);
+    font-size: 20px
+}
+
+.logo {
+    justify-self: center;
+    width: 180px;
+}
+
+.icons-group {
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.burger-icon {
+    width: 38px;
+}
+
+.search-icon {
+    width: 34px;
+}
+
+.profile-icon {
+    width: 26px;
+}
+
+.basket-icon {
+    width: 28px;
+}
