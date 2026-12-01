@@ -25,7 +25,7 @@
     --button-hover-color: var(--color-purewhite);
     --button-radius: 100px;
     --button-border: 2.5px solid var(--color-black);
-    --button-padding: 14px 32px;
+    --button-padding: 22px 38px;
 }
 
 /* faste regler for knapper */
@@ -43,7 +43,8 @@
     color: var(--button-color);
 
     font-family: var(--font-heading);
-    font-size: 24px;
+    font-size: 20px;
+    font-weight: 300;
     text-decoration: none;
 
     cursor: pointer;
@@ -54,6 +55,12 @@
 .button:focus-visible {
     background-color: var(--button-color);
     color: var(--button-hover-color);
+}
+
+/* ændrer farven på billedet i knappen ved hover og focus-visible */
+.button:hover img,
+.button:focus-visible img {
+    filter: invert(1);
 }
 
 
@@ -85,7 +92,7 @@ body {
 
 .top-bar-text p, .top-bar-sprog p {
     font-family: var(--font-body);
-    font-weight: lighter;
+    font-weight: 300;
 }
 
 .top-bar-sprog img {
@@ -107,7 +114,7 @@ body {
     height: 20px;
     width: auto;
     font-family: var(--font-body);
-    font-weight: lighter;
+    font-weight: 300;
 }
 
 .trustpilot {
@@ -130,7 +137,7 @@ body {
     align-items: center;
     gap: 24px;
     font-family: var(--font-heading);
-    font-size: 20px
+    font-size: 18px
 }
 
 .logo {
@@ -164,8 +171,8 @@ body {
     display: grid;
     grid-template-columns: 2fr 3fr;
     align-items: center;
-    gap: 6px;
-    padding: 36px 108px 90px 156px;
+    gap: 78px;
+    padding: 84px 108px 108px 156px; /* læses som et ur */
 }
 
 .hero-image {
@@ -176,25 +183,34 @@ body {
 
 .hero-intro {
     margin: 0;
-    font-size: 20px;
+    font-size: 18px;
     font-family: var(--font-body);
-    font-weight: lighter;
+    font-weight: 300;
     opacity: 0.75;
 }
 
 .hero-text h1 {
     margin: 0;
-    font-size: 52px;
+    font-size: 46px;
     font-family: var(--font-heading);
-    font-weight: lighter;
+    font-weight: 300;
 }
 
 .hero-description {
-    font-size: 24px;
+    font-size: 20px;
     line-height: 1.6;
-    margin-top: 28px;
-    margin-bottom: 42px;
+    margin-top: 34px;
+    margin-bottom: 40px;
     font-family: var(--font-body);
-    font-weight: lighter;
+    font-weight: 300;
     opacity: 0.75;
+}
+
+
+/* baggrunds gradients i hero sektionen */
+.hero-background {
+    background:
+        radial-gradient(ellipse at 100% 25%, var(--color-yellow) 0%, transparent 60%),
+        radial-gradient(ellipse at 75% 75%, var(--color-dustyrose) 0%, transparent 40%),
+        var(--color-backgroundwhite);
 }
