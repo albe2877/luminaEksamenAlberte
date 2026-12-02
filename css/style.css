@@ -72,6 +72,8 @@ body {
 }
 
 
+
+
 .top-bar {
     /* top promo-bar */
     display: flex;
@@ -172,13 +174,13 @@ body {
     grid-template-columns: 2fr 3fr;
     align-items: center;
     gap: 78px;
-    padding: 84px 108px 108px 156px; /* læses som et ur */
+    padding: 84px 108px 108px 156px; /* retningen/rækkefølgen læses som et ur */
 }
 
 .hero-image {
     width: 100%;
     height: auto;
-    transform: scale(1.2); /* forstørre billedet uden at skabe overflow */
+    transform: scale(1.2); /* transform forstørrer billedet uden at skabe overflow */
 }
 
 .hero-intro {
@@ -210,7 +212,132 @@ body {
 /* baggrunds gradients i hero sektionen */
 .hero-background {
     background:
-        radial-gradient(ellipse at 100% 25%, var(--color-yellow) 0%, transparent 60%),
-        radial-gradient(ellipse at 75% 75%, var(--color-dustyrose) 0%, transparent 40%),
+        radial-gradient(ellipse at 100% 20%, var(--color-yellow) 0%, transparent 55%),
+        radial-gradient(ellipse at 75% 60%, var(--color-dustyrose) 0%, transparent 35%), /* gradienternes udseende er udregnet vha. AI */
         var(--color-backgroundwhite);
+
+    padding-bottom: 200px;
+    margin-bottom: -200px; /* sikrer, at hero baggrunden overlapper den næste sektion */
 }
+
+
+/* interaktiv detaljemenu */
+.product-details {
+    padding: 26px;
+}
+
+.details-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    background-color: var(--color-purewhite);
+    border-radius: 24px;
+    min-height: 760px;
+    position: relative;
+    overflow: hidden; /* sikrer, at detaljebillederne ikke stikker uden for containerens hjørner */
+}
+
+/* KNAPPERNE I DETALJEMENUEN */
+/* placeringen af knapperne under hinanden */
+.details-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px; /* gap mellem knapperne */
+    padding-left: 130px;
+}
+
+/*styling af knapperne i detaljemenuen */
+.detail-button {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 22px 38px;
+    background-color: var(--color-backgroundwhite);
+    border: none;
+    border-radius: 100px;
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 300;
+    color: var(--color-black);
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.detail-button:hover,
+.detail-button:focus-visible {
+    background-color: color-mix(in srgb, var(--color-black) 10%, transparent);
+}
+
+.plus-icon {
+    width: 40px;
+    height: auto;
+    padding: 10px;
+    border: 2px var(--color-black) solid;
+    border-radius: 50%;
+    box-sizing: border-box; /* sørger for, at padding og border medregnes i elementets angivne bredde og højde */
+    flex-shrink: 0;
+}
+
+.color-dot {
+    width: 40px;
+    height: 40px;
+    background-color: var(--color-sagegreen);
+    border-radius: 50%;
+    flex-shrink: 0;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* CSS TIL AKTIV DETALJEKNAP */
+/* skjuler detaljeknappens beskrivelse i starttilstanden */
+.detail-description {
+    display: none;
+}
+
+/* styling af den aktive feature */
+.detail-button.active {
+    width: 100%;
+    max-width: 590px;
+    border-radius: 50px;
+    padding: 36px;
+    text-align: left;
+    line-height: 1.6;
+}
+
+/* skjuler plusikon og titel i aktiv tilstand */
+.detail-button.active .plus-icon,
+.detail-button.active .detail-title {
+    display: none;
+}
+
+/* viser beskrivelsen i aktiv tilstand */
+.detail-button.active .detail-description {
+    display: block;
+}
+
+
+/* STYLING AF BILLEDERNE I DETALJEMENUEN */
+.details-image {
+    width: 100%;
+    height: auto;
+    justify-self: center;
+    transform: translateX(-10%) scale(1.1); /* translateX flytter billedet lidt til venstre uden at forstyrre grid layoutet */
+}
+
+/* farver */
+
+
+/* musik uden afbrydelser */
+.details-image.battery-image {
+    transform: translate(-2%, -4%) scale(1.06);
+}
+
+/* klar til udendørslivet */
+
+
+/* kraftfuld lyd */
+
+
+/* bærbart design */
+
+

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,8 +12,8 @@
 
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
 
+<body>
 
 <!-- top bar sektion -->
 <header class="top-bar">
@@ -94,9 +94,16 @@
                 Farver
             </button>
 
-            <button class="detail-button" type="button">
+            <button class="detail-button" type="button" id="battery-button" aria-expanded="false">
                 <img class="plus-icon" src="Images/ikoner/plusIkon.svg" alt="plus ikon">
-                Musik uden afbrydelser
+                <span class="detail-title"> Musik uden afbrydelser </span>
+
+                <span class="detail-description">
+                Musik uden afbrydelser.
+                Nyd op til 18 timers spilletid på én opladning.
+                Med USB-C-opladning er du hurtigt klar til at
+                tage musikken med videre.
+                </span>
             </button>
 
             <button class="detail-button" type="button">
@@ -115,9 +122,11 @@
             </button>
         </article>
 
-        <img class="details-image">
-            <img src="Images/produktBilleder/sageGreenFlyvende.png"
-                 alt="svævende Lumina ONE i Sage Green">
-        </img>
+        <img class="details-image"
+        src="Images/produktBilleder/sageGreenFlyvende.png"
+        alt="svævende Lumina ONE i Sage Green">
     </section>
 </section>
+
+<script src="js/script.js"></script>
+</body>
