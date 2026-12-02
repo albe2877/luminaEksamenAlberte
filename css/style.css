@@ -266,7 +266,7 @@ body {
 
 .detail-button:hover,
 .detail-button:focus-visible {
-    background-color: color-mix(in srgb, var(--color-black) 10%, transparent);
+    background-color: color-mix(in srgb, var(--color-black) 10%, var(--color-backgroundwhite));
 }
 
 .plus-icon {
@@ -316,6 +316,86 @@ body {
 }
 
 
+/* STYLING AF LUKKEKRYDS I DETALJEMENUEN */
+.close-details {
+    position: absolute;
+    top: 26px;
+    right: 26px;
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--color-backgroundwhite);
+    cursor: pointer;
+    z-index: 2;
+    transition: background-color 0.3s;
+}
+
+/* centrerer krydsikonet, når knappen er synlig */
+.close-details:not([hidden]) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* størrelsen på svg'en */
+.close-details img {
+    width: 20px;
+    height: auto;
+}
+
+/* hover-effekt som på de andre detalje knapper */
+.close-details:hover,
+.close-details:focus-visible {
+    background-color: color-mix(in srgb, var(--color-black) 10%, var(--color-backgroundwhite));
+}
+
+
+/* STYLING AF NAVIGATIONSPILENE I DETALJEMENUEN */
+
+.details-navigation {
+    position: absolute;
+    left: 26px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+.details-navigation:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.details-navigation button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--color-backgroundwhite);
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.details-navigation img {
+    width: 20px;
+    height: auto;
+}
+
+.details-navigation button:hover:not(:disabled),
+.details-navigation button:focus-visible {
+    background-color: color-mix(in srgb, var(--color-black) 10%, var(--color-backgroundwhite));
+}
+
+.details-navigation button:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+
 /* STYLING AF BILLEDERNE I DETALJEMENUEN */
 .details-image {
     width: 100%;
@@ -333,11 +413,18 @@ body {
 }
 
 /* klar til udendørslivet */
-
+.details-image.water-image {
+    transform: translate(-2%, 6%) scale(1.06);
+}
 
 /* kraftfuld lyd */
-
+.details-image.sound-image {
+    transform: translate(-8%, 8%) scale(1.16);
+}
 
 /* bærbart design */
+.details-image.portable-image {
+    transform: translate(-6%, 12%) scale(1.12);
+}
 
 

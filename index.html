@@ -13,7 +13,10 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
+<!-- her starter bodyen -->
 <body>
+
+
 
 <!-- top bar sektion -->
 <header class="top-bar">
@@ -33,6 +36,7 @@
         <img src="Images/ikoner/globeWhite.png" alt="globus ikon">
     </article>
 </header>
+
 
 
 <!-- baggrunden med gradients der ligger bag både topmenuen og herosektionen -->
@@ -55,6 +59,7 @@
         </article>
     </section>
 </nav>  
+
 
 
 <!-- hero sektion -->
@@ -81,21 +86,48 @@
          src="Images/produktBilleder/sageGreenMain.png" 
          alt="lumina ONE i Sage Green med tændt ambient lighting">
 </section>
-
 </article>
+
 
 
 <!-- interaktiv detaljemenu ala Apple -->
 <section class="product-details" aria-label="udforsk Lumina ONE">
     <section class="details-container">
+
+        <!-- lukkeknap -->
+        <button class="close-details" type="button" aria-label="luk produktdetalje" hidden>
+        <img src="Images/ikoner/exit.svg" alt="luk ikon">
+        </button>
+
+        <!-- navigation med pile -->
+        <div class="details-navigation" hidden> <!-- div brugt fordi vi arbejder med de to pile samlet som en enhed -->
+            <button class="detail-prev" type="button" aria-label="forrige produktdetalje">
+                <img src="Images/ikoner/pilUp.svg" alt="pil op">
+            </button>
+
+            <button class="detail-next" type="button" aria-label="næste produktdetalje">
+                <img src="Images/ikoner/pilDown.svg" alt="pil ned">
+            </button>
+        </div>
+
+
         <article class="details-menu">
+
+            <!-- farver -->
             <button class="detail-button" type="button">
                 <span class="color-dot"></span>
                 Farver
             </button>
 
-            <button class="detail-button" type="button" id="battery-button" aria-expanded="false">
+            <!-- musik uden afbrydelser -->
+            <button class="detail-button" type="button"
+            data-image="Images/produktBilleder/sageGreenOpladning.png"
+            data-image-class="battery-image"
+            data-alt="detaljebillede af Lumina ONEs USB-C opladerport"
+            aria-expanded="false">
+
                 <img class="plus-icon" src="Images/ikoner/plusIkon.svg" alt="plus ikon">
+
                 <span class="detail-title"> Musik uden afbrydelser </span>
 
                 <span class="detail-description">
@@ -106,22 +138,65 @@
                 </span>
             </button>
 
-            <button class="detail-button" type="button">
+            <!-- klar til udendørslivet -->
+            <button class="detail-button" type="button"
+            data-image="Images/produktBilleder/sageGreenVand.png"
+            data-image-class="water-image"
+            data-alt="Lumina ONE med vanddråber på overfladen"
+            aria-expanded="false">
+
                 <img class="plus-icon" src="Images/ikoner/plusIkon.svg" alt="plus ikon">
-                Klar til udendørslivet
+                
+                <span class="detail-title"> Klar til udendørslivet </span>
+
+                <span class="detail-description">
+                Klar til udendørslivet.
+                Med IPX5-certificering er Lumina ONE
+                modstandsdygtig over for vandstænk,
+                så du trygt kan tage musikken med udenfor.
+                </span>
             </button>
 
-            <button class="detail-button" type="button">
-                <img class="plus-icon" src="Images/ikoner/plusIkon.svg" alt="plus ikon">
-                Kraftfuld lyd
-            </button>
+            <!-- kraftfuld lyd -->
+            <button class="detail-button" type="button"
+            data-image="Images/produktBilleder/sageGreenKraftfuld.png"
+            data-image-class="sound-image"
+            data-alt="Nærbillede af Lumina ONEs front"
+            aria-expanded="false">
 
-            <button class="detail-button" type="button">
                 <img class="plus-icon" src="Images/ikoner/plusIkon.svg" alt="plus ikon">
-                Bærbart design
+
+                <span class="detail-title"> Kraftfuld lyd </span>
+
+                <span class="detail-description">
+                Kraftfuld lyd.
+                Oplev fyldig lyd med op til 100 dB –
+                både til hyggelige stunder og sociale
+                sammenkomster.
+                </span>
+            </button> 
+
+            <!-- bærbart design -->
+            <button class="detail-button" type="button"
+            data-image="Images/produktBilleder/sageGreenBærbar.png"
+            data-image-class="portable-image"
+            data-alt="Detaljebillede af Lumina ONEs strop og karabinhage"
+            aria-expanded="false">
+
+                <img class="plus-icon" src="Images/ikoner/plusIkon.svg" alt="plus ikon">
+
+                <span class="detail-title"> Bærbart design </span>
+
+                <span class="detail-description">
+                Bærbart design.
+                Med en vægt på kun 1,5 kg og en integreret
+                strop med karabinhage er Lumina ONE
+                nem at tage med på farten.
+                </span>
             </button>
         </article>
 
+        <!-- startbillede -->
         <img class="details-image"
         src="Images/produktBilleder/sageGreenFlyvende.png"
         alt="svævende Lumina ONE i Sage Green">
