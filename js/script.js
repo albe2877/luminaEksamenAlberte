@@ -106,6 +106,7 @@ detailNext.addEventListener("click", function () {
 });
 
 
+
 // SCROLL-ANIMATION TIL AMBIENT LIGHTING
 const ambientModes = document.querySelectorAll(".ambient-mode");
 
