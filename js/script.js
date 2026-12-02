@@ -104,3 +104,32 @@ detailNext.addEventListener("click", function () {
         detailButtons[activeIndex + 1].click(); // aktiverer næste knap (+1)
     }
 });
+
+
+// SCROLL-ANIMATION TIL AMBIENT LIGHTING
+const ambientModes = document.querySelectorAll(".ambient-mode");
+
+// registrerer, når et tekstafsnit kommer ind i brugerens synsfelt
+const ambientObserver = new IntersectionObserver(function (entries) {
+
+    entries.forEach(function (entry) {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("visible");
+
+            ambientObserver.unobserve(entry.target);
+        }
+    });
+
+}, {
+    threshold: 0.3
+});
+
+// tilføjer animationen til hver lysindstilling
+ambientModes.forEach(function (mode) {
+
+    mode.classList.add("animate");
+
+    ambientObserver.observe(mode);
+});

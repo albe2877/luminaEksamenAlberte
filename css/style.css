@@ -224,6 +224,8 @@ body {
 /* interaktiv detaljemenu */
 .product-details {
     padding: 26px;
+    position: relative;
+    z-index: 1;
 }
 
 .details-container {
@@ -396,6 +398,7 @@ body {
 }
 
 
+
 /* STYLING AF BILLEDERNE I DETALJEMENUEN */
 .details-image {
     width: 100%;
@@ -428,3 +431,90 @@ body {
 }
 
 
+
+/* AMBIENT LIGHTING SEKTION */
+.ambient-section {
+    background-image: url("../Images/produktBilleder/ambientLighting.png");
+    background-size: 100% auto;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    margin: 0;
+    min-height: 3200px;
+    color: var(--color-purewhite);
+
+    margin-top: -1000px;
+    padding-top: 1000px;
+}
+
+    /* ambient lighting overskrifts tekst */
+    .ambient-intro {
+        text-align: center;
+        padding-top: 212px;
+    }
+
+    .ambient-intro p {
+        font-family: var(--font-heading);
+        font-size: 24px;
+        font-weight: 300;
+        margin: 0;
+        opacity: 0.75;
+    }
+
+    .ambient-intro h2 {
+        font-family: var(--font-heading);
+        font-size: 46px;
+        font-weight: 300;
+        line-height: 1.3;
+        margin: 6px 0 60px;
+    }
+
+    .ambient-intro .ambient-description {
+        font-size: 24px;
+        font-family: var(--font-body);
+        font-weight: 300;
+        line-height: 1.6;
+        max-width: 650px;
+        margin: 0 auto;
+        opacity: 0.75;
+    }
+
+    /* afsnit om lysindstillinger */
+    .ambient-modes {
+        display: flex;
+        flex-direction: column;
+        gap: 520px;
+        padding-top: 520px;
+        padding-left: var(--spacing-large);
+    }
+
+    .ambient-mode {
+        max-width: 440px;
+    }
+
+    .ambient-mode h3 {
+        font-family: var(--font-heading);
+        font-size: 46px;
+        font-weight: 300;
+        margin: 0 0 16px;
+    }
+
+    .ambient-mode p {
+        font-family: var(--font-body);
+        font-size: 22px;
+        font-weight: 300;
+        line-height: 1.6;
+        opacity: 0.75;
+        margin: 0;
+    }
+
+/* scroll animationer til lysindstillings afsnittene */
+.ambient-mode.animate {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.ambient-mode.animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
