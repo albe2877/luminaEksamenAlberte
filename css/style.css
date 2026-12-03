@@ -653,14 +653,10 @@ body {
     padding: 90px var(--spacing-medium);
     background: /* udregnet vha. AI */
         radial-gradient(
-            ellipse at 85% 15%,
-            var(--color-yellow) 0%,
-            transparent 55%
+            ellipse at 85% 15%, var(--color-yellow) 0%, transparent 55%
         ),
         radial-gradient(
-            ellipse at 25% 80%,
-            var(--color-dustyrose) 0%,
-            transparent 65%
+            ellipse at 25% 80%, color-mix(in srgb, var(--color-dustyrose) 60%, transparent) 0%, transparent 65%
         ),
         var(--color-backgroundwhite);
 }
@@ -747,3 +743,6 @@ body {
     aspect-ratio: 1 / 1;
     max-width: 77%;
 }
+
+
+
