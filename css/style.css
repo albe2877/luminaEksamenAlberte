@@ -998,13 +998,14 @@ body {
 /* styling af tekst indholdet */
 .unboxing-content {
     justify-self: center;
+    transform:translateX(12%)
 }
 
 .unboxing-content h2 {
     font-family: var(--font-heading);
     font-size: 28px;
     font-weight: 300;
-    margin: 0 0 38px;
+    margin: 0 0 30px;
 }
 
 .unboxing-content ul {
