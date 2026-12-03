@@ -213,3 +213,21 @@ reviewPrev.addEventListener("click", function () {
 reviewNext.addEventListener("click", function () {
     slideReview(1);
 });
+
+
+
+// DET FÅR DU MED SEKTIONS SCROLL-ANIMATION
+const unboxingImages = document.querySelector(".unboxing-images");
+
+const unboxingObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+        if (entry.intersectionRatio >= 0.4) {
+            entry.target.classList.add("visible"); // når mindst 40% (derfor 0.4) af containeren er synlig, tilføjes visible, og billederne svæver op
+        } else {
+            entry.target.classList.remove("visible"); // når mindre end 40% synlig remover den
+        }
+    });
+}, { threshold: 0.4 });
+
+unboxingImages.classList.add("animate");
+unboxingObserver.observe(unboxingImages);

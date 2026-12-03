@@ -998,7 +998,7 @@ body {
 /* styling af tekst indholdet */
 .unboxing-content {
     justify-self: center;
-    transform:translateX(12%)
+    transform:translateX(14%)
 }
 
 .unboxing-content h2 {
@@ -1019,4 +1019,32 @@ body {
 
 .unboxing-content li::marker { /* gør det muligt at style punkttegnene uden at påvirke teksten */
     font-size: 12px;
+}
+
+
+
+/* DET FÅR DU MED SCROLL-ANIMATION */
+/* bevælgelser udregnet vha. AI */
+.unboxing-images.animate img {
+    transition: transform 4s ease-in-out;
+}
+
+.unboxing-images.animate:not(.visible) .unboxing-bag {
+    transform: translateY(25%);
+}
+
+.unboxing-images.animate:not(.visible) .unboxing-lid {
+    transform: translateY(70%);
+}
+
+.unboxing-images.animate:not(.visible) .unboxing-speaker {
+    transform: translateY(50%);
+}
+
+.unboxing-images.animate:not(.visible) .unboxing-cable {
+    transform: translateY(60%);
+}
+
+.unboxing-images.animate:not(.visible) .unboxing-guide {
+    transform: translateY(35%);
 }
