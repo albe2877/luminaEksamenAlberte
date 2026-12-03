@@ -850,3 +850,82 @@ body {
 .bundle-color:hover {
     outline: 2px solid var(--color-black); /* outline laver kanten omkring farveknappen, så der ikke er en farvet ring rundt om knappen når man ikke hover */
 }
+
+
+
+/* APPSEKTION */
+.app-section {
+    padding: 0 var(--spacing-medium) 156px;
+}
+
+.app-section h2 {
+    font-family: var(--font-heading);
+    font-size: 46px;
+    font-weight: 300;
+    text-align: center;
+    margin: 0 0 80px;
+}
+
+.app-container {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.app-content {
+    max-width: 500px;
+}
+
+.app-content p {
+    font-family: var(--font-body);
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.6;
+    margin: 0 0 26px;
+}
+
+.app-download {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 64px;
+}
+
+.app-store-button {
+    width: 240px;
+    height: 80px;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+.app-store-button img {
+    display: block;
+    width: 174px;
+    height: auto;
+}
+
+.app-store-button:last-child img {
+    transform: scale(0.9);
+}
+
+.app-images {
+    position: relative;
+    padding-left: 104px;
+}
+
+.app-lifestyle {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.58 / 1; /* fundet vha. AI */
+    object-fit: cover;
+    border-radius: 24px;
+}
+
+.app-phone {
+    position: absolute;
+    width: 180px;
+    height: auto;
+    left: 0;
+    bottom: -60px;
+}
