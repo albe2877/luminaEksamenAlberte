@@ -929,3 +929,25 @@ body {
     left: 0;
     bottom: -60px;
 }
+
+
+/* DET FÅR DU MED SEKTION */
+.unboxing-section {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    gap: var(--spacing-medium);
+    padding: 78px var(--spacing-large) 156px;
+}
+
+.unboxing-images {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3; /* ved at bruge et størrelsesforhold frem for en fast højde kan hele kompositionen skalere med skærmens bredde */
+}
+
+.unboxing-images img {
+    position: absolute;
+    height: auto;
+}
+
