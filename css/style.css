@@ -649,6 +649,7 @@ body {
 
 
 /* UGC-GALLERI SEKTION */
+/* gradient baggrund */
 .ugc-section {
     padding: 90px var(--spacing-medium);
     background: /* udregnet vha. AI */
@@ -656,9 +657,12 @@ body {
             ellipse at 85% 15%, var(--color-yellow) 0%, transparent 55%
         ),
         radial-gradient(
-            ellipse at 25% 80%, color-mix(in srgb, var(--color-dustyrose) 60%, transparent) 0%, transparent 65%
+            ellipse at 15% 50%, color-mix(in srgb, var(--color-dustyrose) 60%, transparent) 0%, transparent 65%
         ),
         var(--color-backgroundwhite);
+
+        padding-bottom: 780px;
+        margin-bottom: -690px;
 }
 
     /* tekst til ugc-sektion */
@@ -690,7 +694,7 @@ body {
 
     .ugc-outro h3 {
         font-family: var(--font-heading);
-        font-size: 24px;
+        font-size: 28px;
         font-weight: 300;
         margin: 0 0 6px;
     }
@@ -746,3 +750,102 @@ body {
 
 
 
+/* MERSALGS SEKTION */
+.bundle-section {
+    margin: 0 var(--spacing-small);
+    padding-bottom: 78px;
+    position: relative;
+}
+
+.bundle-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: var(--spacing-small);
+    background-color: var(--color-purewhite);
+    border-radius: 24px;
+    padding: 78px var(--spacing-small);
+}
+
+.bundle-images img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* tekst til mersalgs sektionen */
+.bundle-content {
+    text-align: center;
+    max-width: 550px;
+    justify-self: center;
+}
+
+.bundle-content h2 {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 300;
+    line-height: 1.3;
+    margin: 0 0 12px;
+}
+
+.bundle-description {
+    font-family: var(--font-body);
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.6;
+    margin: 0 0 36px;
+}
+
+.bundle-color-name {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 300;
+    margin: 12px 0 36px;
+}
+
+.bundle-price {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 300;
+    margin: 0 0 20px;
+}
+
+/* farveknapperne i mersalgs sektionen */
+.bundle-colors {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.bundle-color {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+.sage-green {
+    background-color: var(--color-sagegreen);
+}
+
+.moonlight-white {
+    background-color: var(--color-moonlightwhite);
+}
+
+.lavender-mist {
+    background-color: var(--color-lavendermist);
+}
+
+.dusty-rose {
+    background-color: var(--color-dustyrose);
+}
+
+.bundle-color.active,
+.bundle-color:hover {
+    outline: 2px solid var(--color-black); /* outline laver kanten omkring farveknappen, så der ikke er en farvet ring rundt om knappen når man ikke hover */
+}
