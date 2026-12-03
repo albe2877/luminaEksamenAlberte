@@ -1043,6 +1043,10 @@ body {
 
 /* FÆLLES GRADIENT BAGGRUND TIL LIFESTYLE SEKTIONERNE */
 /* placeringer fundet vha. AI */
+
+/* ellipsernes første to procenter bestemmer den vandrette radius (bredde) og den lodrette radius (højde) */
+/* de næste to procenter bestemmer hvor i containeren ellipsens centrum placeres i procenter - første i bredden, næst i højden */
+
 .lifestyle-background {
     background:
         radial-gradient(
@@ -1056,8 +1060,8 @@ body {
             transparent 100%
         ),
         radial-gradient(
-            ellipse 65% 20% at 90% 65%,
-            color-mix(in srgb, var(--color-dustyrose) 60%, transparent) 0%,
+            ellipse 65% 20% at 90% 60%,
+            color-mix(in srgb, var(--color-dustyrose) 50%, transparent) 0%,
             transparent 100%
         ),
         radial-gradient(
