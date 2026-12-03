@@ -649,20 +649,9 @@ body {
 
 
 /* UGC-GALLERI SEKTION */
-/* gradient baggrund */
 .ugc-section {
     padding: 90px var(--spacing-medium);
-    background: /* udregnet vha. AI */
-        radial-gradient(
-            ellipse at 85% 15%, var(--color-yellow) 0%, transparent 55%
-        ),
-        radial-gradient(
-            ellipse at 15% 50%, color-mix(in srgb, var(--color-dustyrose) 60%, transparent) 0%, transparent 65%
-        ),
-        var(--color-backgroundwhite);
-
-        padding-bottom: 780px;
-        margin-bottom: -690px;
+    padding-bottom: 78px;
 }
 
     /* tekst til ugc-sektion */
@@ -755,6 +744,7 @@ body {
     margin: 0 var(--spacing-small);
     padding-bottom: 78px;
     position: relative;
+    z-index: 1;
 }
 
 .bundle-container {
@@ -1047,4 +1037,33 @@ body {
 
 .unboxing-images.animate:not(.visible) .unboxing-guide {
     transform: translateY(35%);
+}
+
+
+
+/* FÆLLES GRADIENT BAGGRUND TIL LIFESTYLE SEKTIONERNE */
+/* placeringer fundet vha. AI */
+.lifestyle-background {
+    background:
+        radial-gradient(
+            ellipse 60% 20% at 90% 5%,
+            var(--color-yellow) 0%,
+            transparent 100%
+        ),
+        radial-gradient(
+            ellipse 70% 25% at 15% 35%,
+            color-mix(in srgb, var(--color-dustyrose) 50%, transparent) 0%,
+            transparent 100%
+        ),
+        radial-gradient(
+            ellipse 65% 20% at 90% 65%,
+            color-mix(in srgb, var(--color-dustyrose) 60%, transparent) 0%,
+            transparent 100%
+        ),
+        radial-gradient(
+            ellipse 65% 25% at 10% 85%,
+            var(--color-yellow) 0%,
+            transparent 100%
+        ),
+        var(--color-backgroundwhite);
 }
