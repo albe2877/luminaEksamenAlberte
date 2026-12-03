@@ -931,6 +931,7 @@ body {
 }
 
 
+
 /* DET FÅR DU MED SEKTION */
 .unboxing-section {
     display: grid;
@@ -951,3 +952,70 @@ body {
     height: auto;
 }
 
+/* individuelle billeders placering - fundet vha. AI for at spare tid */
+.unboxing-bag {
+    width: 45%;
+    top: -2%;
+    left: 0;
+    z-index: 1;
+}
+
+.unboxing-lid {
+    width: 46%;
+    top: 3%;
+    left: 50%;
+    z-index: 2;
+}
+
+.unboxing-box {
+    width: 55%;
+    bottom: -2%;
+    left: 25%;
+    z-index: 3;
+}
+
+.unboxing-speaker {
+    width: 35%;
+    top: 32%;
+    left: 38%;
+    z-index: 4;
+}
+
+.unboxing-cable {
+    width: 16%;
+    top: 46%;
+    left: 76%;
+    z-index: 4;
+}
+
+.unboxing-guide {
+    width: 20%;
+    top: 64%;
+    left: 79%;
+    z-index: 4;
+}
+
+/* styling af tekst indholdet */
+.unboxing-content {
+    justify-self: center;
+}
+
+.unboxing-content h2 {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 300;
+    margin: 0 0 38px;
+}
+
+.unboxing-content ul {
+    font-family: var(--font-body);
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.6;
+    padding-left: 26px;
+    margin: 0;
+}
+
+.unboxing-content li::marker { /* gør det muligt at style punkttegnene uden at påvirke teksten */
+    font-size: 12px;
+}
