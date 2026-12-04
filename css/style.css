@@ -1164,3 +1164,109 @@ body {
 .specifications-section .button {
     margin-top: 32px;
 }
+
+
+
+/* FOOTER STYLING */
+.site-footer {
+    background-color: var(--color-dustyrose);
+    padding: 136px var(--spacing-medium) 136px;
+    color: var(--color-black);
+    font-family: var(--font-body);
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 78px;
+    align-items: stretch;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-logo {
+    display: block;
+    width: 520px;
+    max-width: 100%;
+    height: auto;
+}
+
+.footer-brand p {
+    max-width: 520px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.5;
+    margin: 46px 0 46px;
+}
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: auto;
+}
+
+.footer-socials img {
+    display: block;
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 64px;
+    padding-top: 36px;
+}
+
+.footer-links section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 26px;
+}
+
+.footer-links h3 {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 300;
+    margin: 0;
+}
+
+.site-footer a {
+    color: var(--color-black);
+    font-size: 18px;
+    font-weight: 300;
+    text-decoration: none;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible { /* laver linjen under teksten, når musen hover over tekst */
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid var(--color-black);
+    margin-top: 52px;
+    padding-top: 52px;
+}
+
+.footer-bottom p {
+    font-size: 18px;
+    font-weight: 300;
+    margin: 0;
+}
+
+.footer-bottom nav {
+    display: flex;
+    align-items: center;
+    gap: 46px;
+}
