@@ -1046,7 +1046,6 @@ body {
 
 /* ellipsernes første to procenter bestemmer den vandrette radius (bredde) og den lodrette radius (højde) */
 /* de næste to procenter bestemmer hvor i containeren ellipsens centrum placeres i procenter - første i bredden, næst i højden */
-
 .lifestyle-background {
     background:
         radial-gradient(
