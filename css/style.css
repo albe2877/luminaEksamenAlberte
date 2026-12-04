@@ -1077,7 +1077,7 @@ body {
 .specifications-section {
     background-color: var(--color-purewhite);
     margin: 0 var(--spacing-small);
-    padding: var(--spacing-small);
+    padding: 6px var(--spacing-small) var(--spacing-small);
     border-radius: 24px;
 }
 
@@ -1089,10 +1089,10 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 0;
+    padding: 20px 0;
     font-family: var(--font-heading);
-    font-size: 28px;
-    font-weight: 500;
+    font-size: 24px;
+    font-weight: 300;
     cursor: pointer;
     list-style: none;
 }
@@ -1134,4 +1134,33 @@ body {
 .specifications-section summary:hover .specification-icon,
 .specifications-section summary:focus-visible .specification-icon {
     background-color: var(--color-backgroundwhite);
+}
+
+/* styling af tekst til de åbne kategorier */
+.specification-content {
+    padding: 26px 24px 44px;
+}
+
+.specification-content h3 {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 300;
+    margin: 0 0 4px;
+}
+
+.specification-content p {
+    font-family: var(--font-body);
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.6;
+    margin: 0 0 26px;
+}
+
+.specification-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* knap */
+.specifications-section .button {
+    margin-top: 32px;
 }
