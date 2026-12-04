@@ -1064,7 +1064,7 @@ body {
             transparent 100%
         ),
         radial-gradient(
-            ellipse 65% 25% at 10% 85%,
+            ellipse 65% 15% at 10% 82%,
             var(--color-yellow) 0%,
             transparent 100%
         ),
@@ -1167,9 +1167,22 @@ body {
 
 
 
+/* LINEAR GRADIENT BAGGRUND */
+.footer-background {
+    background: linear-gradient(
+        to bottom,
+        var(--color-backgroundwhite) 0%,
+        var(--color-dustyrose) 40%
+    );
+
+    margin-top: -100px;
+    padding-top: 100px;
+}
+
+
+
 /* FOOTER STYLING */
 .site-footer {
-    background-color: var(--color-dustyrose);
     padding: 136px var(--spacing-medium) 136px;
     color: var(--color-black);
     font-family: var(--font-body);
