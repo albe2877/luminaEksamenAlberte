@@ -1070,3 +1070,68 @@ body {
         ),
         var(--color-backgroundwhite);
 }
+
+
+
+/* TEKNISKE SPECIFIKATIONER SEKTION */
+.specifications-section {
+    background-color: var(--color-purewhite);
+    margin: 0 var(--spacing-small);
+    padding: var(--spacing-small);
+    border-radius: 24px;
+}
+
+.specifications-section details {
+    border-bottom: 2px solid #bcbcbc;
+}
+
+.specifications-section summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 500;
+    cursor: pointer;
+    list-style: none;
+}
+
+.specifications-section summary::-webkit-details-marker {
+    display: none; /* fjerner browserens standardpil */
+}
+
+.specification-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--color-black);
+    border-radius: 50%;
+    box-sizing: border-box;
+    flex-shrink: 0; /* elementet ikke må blive mindre, selvom der mangler plads - relevant for responsivitet */
+    background-image: url("../Images/ikoner/plusIkon.svg");
+    background-position: center;
+    background-repeat: no-repeat; /* CSS gentager typisk et baggrundsbillede, hvis billedet er mindre end det element, det ligger i */
+    background-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.specifications-section details[open] .specification-icon {
+    background-image: none; /* fjerner plus ikonet ved åben sektion */
+}
+
+.specifications-section details[open] .specification-icon::before { /* opretter et pseudo-element før elementets øvrige indhold */
+    content: ""; /* aktiverer pseudo-elementet uden tekstindhold */
+
+    /* laver en lille streg ala minus */
+    width: 16px;
+    height: 2px;
+    background-color: var(--color-black);
+}
+
+.specifications-section summary:hover .specification-icon,
+.specifications-section summary:focus-visible .specification-icon {
+    background-color: var(--color-backgroundwhite);
+}
