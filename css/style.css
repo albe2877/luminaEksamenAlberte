@@ -1420,7 +1420,12 @@ body {
 
 /* interaktiv detaljemenu mobil ver. */
 .product-details {
-    padding: var(--spacing-small);
+    padding: var(--spacing-small); /* skaber en linear gradient baggrund, der blender ind i næste sektion */
+    background: linear-gradient(
+        to bottom,
+        transparent 0px,
+        var(--color-black) 600px
+    );
 }
 
 .details-container {
@@ -1506,6 +1511,55 @@ body {
     width: calc(100% + 32px);
     justify-self: end;
     transform: translateX(16px);
+}
+
+
+
+/* ambient lighting sektion mobil ver. */
+.ambient-section {
+    background-image: url("../Images/produktBilleder/ambientLightingMobile.png"); /* flippet billede for at tilpasse designet bedre til mobil versionen */
+    background-color: var(--color-black);
+    background-size: 150% auto;
+    background-position: left bottom; /* fastholder billedets venstre kant, hvor højtaleren befinder sig på det flippede billede */
+    min-height: auto;
+    margin-top: 0; /* da vi har lavet gradienten med en baggrund i tidligere sektion istedet for førhenværende løsning */
+    padding-top: 0;
+    padding-bottom: 120px;
+}
+
+.ambient-intro {
+    padding: 60px var(--spacing-medium) 0;
+}
+
+.ambient-intro p {
+    font-size: 18px;
+}
+
+.ambient-intro h2 {
+    font-size: 36px;
+    margin: 6px 0 24px;
+}
+
+.ambient-intro .ambient-description {
+    font-size: 18px;
+}
+
+.ambient-modes {
+    gap: 120px;
+    padding-top: 120px;
+    padding-left: var(--spacing-medium);
+}
+
+.ambient-mode {
+    max-width: 180px;
+}
+
+.ambient-mode h3 {
+    font-size: 30px;
+}
+
+.ambient-mode p {
+    font-size: 18px;
 }
 
 
