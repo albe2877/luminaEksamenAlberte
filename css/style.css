@@ -1819,7 +1819,7 @@ body {
 
 /* tekniske specifikationer mobil ver. */
 .specification-content {
-    padding: var(--spacing-small) 6px 16px;
+    padding: var(--spacing-small) 6px 22px;
 }
 
 .specification-content h3 {
@@ -1828,7 +1828,7 @@ body {
 
 .specification-content p {
     font-size: 18px;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
 }
 
 .specification-icon {
@@ -1847,42 +1847,45 @@ body {
 }
 
 .specifications-section .button {
-    margin-top: var(--spacing-medium);
+    margin-top: 28px;
 }
 
 
 
 /* footer mobil ver. */
+/* overordnet layout */
 .site-footer {
     padding: var(--spacing-large) var(--spacing-medium);
 }
 
 .footer-main {
-    grid-template-columns: 1fr;
-    gap: 48px;
+    grid-template-columns: 1fr; /* placerer brandindhold og navigation under hinanden */
+    gap: 42px;
 }
 
+/* brandidentitet og sociale medier */
 .footer-logo {
     width: 280px;
 }
 
 .footer-brand p {
     font-size: 18px;
-    margin: 24px 0 32px;
+    margin: 24px 0 42px;
 }
 
 .footer-socials {
     gap: 24px;
 }
 
+/* footernavigation */
 .footer-links {
     grid-template-columns: 1fr 1fr; /* fordeler pladsen ligeligt mellem to kolonner */
-    gap: 32px 16px;
+    gap: 32px 16px; /* lodret og vandret afstand mellem kategorierne */
     padding-top: 0;
 }
 
 .footer-links section {
-    gap: 16px;
+    gap: 16px; /* afstand mellem links i den enkelte kategori */
 }
 
 .footer-links h3 {
@@ -1891,23 +1894,26 @@ body {
 
 .site-footer a {
     font-size: 16px;
-    overflow-wrap: anywhere; /* tillader browseren at bryde lange ord over flere linjer, hvis de ellers ville skabe overflow */
+    overflow-wrap: anywhere; /* tillader lange ord at blive brudt for at undgå overflow */
 }
 
+
+/* copyright og juridiske links */
 .footer-bottom {
-    flex-direction: column;
-    align-items: flex-start;
+    flex-direction: column; /* placerer copyright og juridiske links under hinanden */
+    align-items: flex-start; /* venstrestiller indholdet */
     gap: 24px;
     margin-top: 40px;
-    padding-top: 24px;
+    padding-top: 40px;
 }
 
-.footer-bottom p {
-    font-size: 14px;
+.footer-bottom p,
+.footer-bottom a {
+    font-size: 16px;
 }
 
 .footer-bottom nav {
-    flex-wrap: wrap; /* rykker indhold ned på næste linje frem for at skabe overflow */
+    flex-wrap: wrap; /* tillader links at rykke ned på næste linje */
     gap: 16px;
 }
 }
