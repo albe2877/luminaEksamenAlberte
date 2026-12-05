@@ -1817,6 +1817,41 @@ body {
 
 
 
+/* tekniske specifikationer mobil ver. */
+.specification-content {
+    padding: var(--spacing-small) 6px 16px;
+}
+
+.specification-content h3 {
+    font-size: 20px;
+}
+
+.specification-content p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.specification-icon {
+    width: 30px;
+    height: 30px;
+    background-size: 12px;
+}
+
+.specifications-section details[open] .specification-icon::before {
+    width: 12px;
+}
+
+.specifications-section {
+    padding-top: 0;
+    padding-bottom: 26px;
+}
+
+.specifications-section .button {
+    margin-top: var(--spacing-medium);
+}
+
+
+
 /* footer mobil ver. */
 .site-footer {
     padding: var(--spacing-large) var(--spacing-medium);
