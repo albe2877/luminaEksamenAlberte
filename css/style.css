@@ -1743,7 +1743,7 @@ body {
 
 /* app sektion mobil ver. */
 .app-section {
-    padding: 0 var(--spacing-medium) var(--spacing-large);
+    padding: 0 var(--spacing-medium) 0px;
 }
 
 .app-section h2 {
@@ -1790,6 +1790,29 @@ body {
 .app-phone {
     width: 90px;
     bottom: 0;
+}
+
+
+
+/* det får du med sektion mobil ver. */
+.unboxing-section {
+    grid-template-columns: 1fr; /* indhold stackes over hinanden istedet for ved siden af */
+    gap: var(--spacing-large);
+    padding: var(--spacing-large) var(--spacing-medium);
+}
+
+.unboxing-content {
+    transform: none;
+}
+
+.unboxing-content h2 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.unboxing-content ul {
+    font-size: 18px;
 }
 
 
