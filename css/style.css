@@ -1938,7 +1938,7 @@ body {
             transparent 100%
         ),
         radial-gradient(
-            circle 340px at 50% 84%,
+            circle 70vw at 50% 84%, /* vw så cirklen skaleres med skærmbredden frem for at bruge px */
             var(--color-yellow) 0%,
             transparent 100%
         ),
