@@ -1426,7 +1426,7 @@ body {
 .details-container {
     grid-template-columns: 1fr;
     min-height: auto; /* fjerner den tidligere fastlagte højde på sektionen */
-    padding: 24px 16px;
+    padding: var(--spacing-small) var(--spacing-small);
     gap: 24px;
 }
 
@@ -1439,8 +1439,56 @@ body {
 
 .details-menu {
     padding-left: 0;
-    align-items: center;
+    align-items: center; /* centrering af elementer frem for venstrestilling */
     gap: 12px;
+}
+
+.detail-button {
+    font-size: 18px;
+    padding: 18px 26px;
+    gap: 16px;
+    max-width: 100%;
+    text-align: left;
+}
+
+.plus-icon {
+    width: 30px;
+    padding: 7px;
+}
+
+.color-dot {
+    width: 30px;
+    height: 30px;
+}
+
+.detail-button.active {
+    max-width: 100%;
+    padding: 24px;
+    border-radius: 30px;
+}
+
+/* resetter alle billederne, før jeg manuelt placere dem til mobil versionen */
+.details-image.battery-image,
+.details-image.water-image,
+.details-image.sound-image,
+.details-image.portable-image {
+    transform: none;
+}
+
+.close-details {
+    top: 16px;
+    right: 16px;
+    width: 44px;
+    height: 44px;
+}
+
+.close-details img {
+    height: 14px;
+}
+
+/* fjerner navigationspilene */
+.details-navigation:not([hidden]) {
+    display: none;
 }
 
 
