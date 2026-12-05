@@ -1409,11 +1409,38 @@ body {
 /* gradient rækkefølge: x-placering, y-placering, fuld farve og gennemsigtigt slutpunkt */
 .hero-background {
     
-    /* ellipse form ændret til circle grundet nye skærmdimensioner */
+    /* ellipse ændret til circle grundet nye skærmdimensioner */
     background:
         radial-gradient(circle at 10% 20%, var(--color-yellow) 0%, transparent 45%),
         radial-gradient(circle at 45% 65%, var(--color-dustyrose) 0%, transparent 40%),
         var(--color-backgroundwhite);
+}
+
+
+
+/* interaktiv detaljemenu mobil ver. */
+.product-details {
+    padding: var(--spacing-small);
+}
+
+.details-container {
+    grid-template-columns: 1fr;
+    min-height: auto; /* fjerner den tidligere fastlagte højde på sektionen */
+    padding: 24px 16px;
+    gap: 24px;
+}
+
+.details-image {
+    grid-row: 1; /* placere billedet i det første row i griddet, så det placeres før knapperne */
+    width: 100%;
+    max-width: 280px;
+    transform: none;
+}
+
+.details-menu {
+    padding-left: 0;
+    align-items: center;
+    gap: 12px;
 }
 
 
