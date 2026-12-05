@@ -1916,4 +1916,32 @@ body {
     flex-wrap: wrap; /* tillader links at rykke ned på næste linje */
     gap: 16px;
 }
+
+
+
+/* baggrundsgradient mobil ver. */
+.lifestyle-background {
+    background:
+        radial-gradient(
+            ellipse 90% 13% at 90% 6%,
+            var(--color-yellow) 0%,
+            transparent 100%
+        ),
+        radial-gradient(
+            ellipse 100% 16% at 5% 24%,
+            color-mix(in srgb, var(--color-dustyrose) 65%, transparent) 0%,
+            transparent 100%
+        ),
+        radial-gradient(
+            ellipse 100% 16% at 100% 55%,
+            color-mix(in srgb, var(--color-dustyrose) 65%, transparent) 0%,
+            transparent 100%
+        ),
+        radial-gradient(
+            circle 340px at 50% 84%,
+            var(--color-yellow) 0%,
+            transparent 100%
+        ),
+        var(--color-backgroundwhite);
+}
 }
