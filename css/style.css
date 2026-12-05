@@ -182,7 +182,7 @@ body {
 .hero-image {
     width: 100%;
     height: auto;
-    transform: scale(1.2); /* transform forstørrer billedet uden at skabe overflow */
+    transform: scale(1.2); /* forstørrer billedet visuelt uden at ændre dets plads i layoutet */
 }
 
 .hero-intro {
@@ -1304,7 +1304,12 @@ body {
     --spacing-small: 16px;
     --spacing-medium: 24px;
     --spacing-large: 64px;
-    --button-padding: 16px 26px;
+    --button-padding: 18px 26px;
+}
+
+/* generel knap tekst */
+.button {
+    font-size: 18px;
 }
 
 
@@ -1352,7 +1357,7 @@ body {
 }
 
 .burger-icon {
-    width: 32px;
+    width: 30px;
 }
 
 .search-icon {
@@ -1365,6 +1370,37 @@ body {
 
 .basket-icon {
     width: 24px;
+}
+
+
+
+/* hero sektion mobil ver. */
+.hero {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 40px var(--spacing-medium) var(--spacing-large);
+}
+
+.hero-text {
+    text-align: center; /* centrering af teksten frem for førhen at være venstrestillet */
+}
+
+.hero-intro {
+    font-size: 16px;
+}
+
+.hero-text h1 {
+    font-size: 36px;
+}
+
+.hero-description {
+    font-size: 18px;
+    margin-top: 24px;
+    margin-bottom: 28px;
+}
+
+.hero-image {
+    transform: scale(1.1);
 }
 
 
