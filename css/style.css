@@ -1564,6 +1564,71 @@ body {
 
 
 
+/* anmeldelses sektion mobil ver. */
+.reviews-section {
+    padding: var(--spacing-large) var(--spacing-medium) var(--spacing-medium);
+}
+
+.reviews-section h2 {
+    font-size: 36px;
+    margin-bottom: 24px;
+}
+
+.review-slide {
+    grid-template-columns: 1fr; /* en kolonne frem for de tidligere 2 */
+    gap: 32px;
+}
+
+.review-text {
+    justify-self: center;
+}
+
+/* knapper */
+.reviews-navigation {
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.reviews-navigation button {
+    width: 44px; /* samme som lukkeknap fra tidligere sektion for visuel konsistens */
+    height: 44px;
+}
+
+.reviews-navigation img {
+    width: 16px;
+    height: 16px;
+}
+
+/* tekst */
+.review-description {
+    font-size: 18px;
+}
+
+.review-author {
+    font-size: 18px;
+}
+
+.review-stars {
+    height: 24px;
+}
+
+/* billeder */
+/* passende størrelser og procenter fundet vha. AI */
+.review-images {
+    padding-left: 20%;
+}
+
+.review-product {
+    width: 40%;
+    border-radius: 16px;
+}
+
+.review-lifestyle {
+    border-radius: 16px;
+}
+
+
+
 /* app sektion mobil ver. */
 .app-section {
     padding: 0 var(--spacing-medium) var(--spacing-large);
