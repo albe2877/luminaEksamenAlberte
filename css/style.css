@@ -126,6 +126,8 @@ body {
 }
 
 
+
+/* top menu sektion */
 .topmenu {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -1328,6 +1330,41 @@ body {
 .trustpilot-items,
 .top-bar-sprog {
     display: none;
+}
+
+
+
+/* topmenu mobil ver. */
+.topmenu {
+    padding: 12px var(--spacing-small);
+}
+
+.menu-group p {
+    display: none; /* fjerner menu teksten, så der kun ses selve burger ikonet */
+}
+
+.logo {
+    width: 120px;
+}
+
+.icons-group {
+    gap: 12px;
+}
+
+.burger-icon {
+    width: 28px;
+}
+
+.search-icon {
+    width: 24px;
+}
+
+.profile-icon {
+    width: 20px;
+}
+
+.basket-icon {
+    width: 22px;
 }
 
 
