@@ -1317,7 +1317,7 @@ body {
 /* topbar mobil ver. */
 .top-bar {
     justify-content: center;
-    padding: 8px var(--spacing-small);
+    padding: 12px var(--spacing-small);
     font-size: 14px;
     letter-spacing: 0;
 }
@@ -1693,6 +1693,50 @@ body {
     grid-column: 2;
     grid-row: 3;
     max-width: 100%;
+}
+
+
+
+/* mersalgs sektion mobil ver. */
+.bundle-section {
+    padding-bottom: var(--spacing-large);
+}
+
+.bundle-container {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-medium);
+    padding: 32px var(--spacing-small);
+}
+
+.bundle-content {
+    transform: none; /* fjerner en forskydning der var på desktop versionen */
+}
+
+/* farveknapper */
+.bundle-color {
+    width: 36px; /* forstørret for bedre brugeroplevelse */
+    height: 36px;
+}
+
+/* tekst */
+.bundle-content h2 {
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+
+.bundle-description {
+    font-size: 18px;
+    margin-bottom: 24px;
+}
+
+.bundle-color-name {
+    font-size: 18px;
+    margin: 12px 0 24px;
+}
+
+.bundle-price {
+    font-size: 28px;
+    margin-bottom: 12px;
 }
 
 
