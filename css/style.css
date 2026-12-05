@@ -1283,3 +1283,47 @@ body {
     align-items: center;
     gap: 46px;
 }
+
+
+
+
+
+
+/* RESPONSIVITET */
+/* media query tilpasser designet når der er tale om skærmbredder på 1024px og derunder */
+@media (max-width: 1024px) {
+
+/* spacing variable mobil ver. */
+:root {
+    --spacing-small: 16px;
+    --spacing-medium: 24px;
+    --spacing-large: 64px;
+    --button-padding: 16px 26px;
+}
+
+
+
+/* topbar mobil ver. */
+.top-bar {
+    justify-content: center;
+    padding: 8px var(--spacing-small);
+    font-size: 10px;
+    letter-spacing: 0;
+}
+
+.top-bar-text {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px; /* minimumsafstand i tilfælde af endnu mindre skærme */
+}
+
+.top-bar-text p {
+    margin: 0;
+}
+
+.trustpilot-items,
+.top-bar-sprog {
+    display: none;
+}
+
+}
