@@ -1289,6 +1289,10 @@ body {
 
 
 
+
+
+
+
 /* RESPONSIVITET */
 /* media query tilpasser designet når der er tale om skærmbredder på 1024px og derunder */
 @media (max-width: 1024px) {
@@ -1307,7 +1311,7 @@ body {
 .top-bar {
     justify-content: center;
     padding: 8px var(--spacing-small);
-    font-size: 10px;
+    font-size: 14px;
     letter-spacing: 0;
 }
 
@@ -1326,4 +1330,117 @@ body {
     display: none;
 }
 
+
+
+/* app sektion mobil ver. */
+.app-section {
+    padding: 0 var(--spacing-medium) var(--spacing-large);
+}
+
+.app-section h2 {
+    font-size: 30px;
+    margin-bottom: 32px;
+}
+
+.app-container {
+    grid-template-columns: 1fr; /* ændrer griddet fra 2 kolonne til 1 */
+    gap: 40px;
+}
+
+.app-content {
+    max-width: 100%; /* elementerne bliver ikke bredere end deres container */
+    text-align: center;
+}
+
+.app-content p {
+    font-size: 18px;
+}
+
+.app-download {
+    flex-direction: column; /* stabler tekst og billede over hinanden frem for ved siden af */
+    margin-top: 32px;
+}
+
+/* nye størrelser og placeringer fundet vha. AI */
+.app-store-button {
+    width: 210px;
+    max-width: 100%;
+    height: 64px;
+}
+
+.app-store-button img {
+    width: 150px;
+    max-width: 85%;
+}
+
+.app-images {
+    padding-left: 52px;
+    padding-bottom: 30px;
+}
+
+.app-phone {
+    width: 90px;
+    bottom: 0;
+}
+
+
+
+/* footer mobil ver. */
+.site-footer {
+    padding: var(--spacing-large) var(--spacing-medium);
+}
+
+.footer-main {
+    grid-template-columns: 1fr;
+    gap: 48px;
+}
+
+.footer-logo {
+    width: 280px;
+}
+
+.footer-brand p {
+    font-size: 18px;
+    margin: 24px 0 32px;
+}
+
+.footer-socials {
+    gap: 24px;
+}
+
+.footer-links {
+    grid-template-columns: 1fr 1fr; /* fordeler pladsen ligeligt mellem to kolonner */
+    gap: 32px 16px;
+    padding-top: 0;
+}
+
+.footer-links section {
+    gap: 16px;
+}
+
+.footer-links h3 {
+    font-size: 20px;
+}
+
+.site-footer a {
+    font-size: 16px;
+    overflow-wrap: anywhere; /* tillader browseren at bryde lange ord over flere linjer, hvis de ellers ville skabe overflow */
+}
+
+.footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    margin-top: 40px;
+    padding-top: 24px;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+}
+
+.footer-bottom nav {
+    flex-wrap: wrap; /* rykker indhold ned på næste linje frem for at skabe overflow */
+    gap: 16px;
+}
 }
