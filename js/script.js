@@ -2,6 +2,14 @@
 const detailButtons = document.querySelectorAll(".detail-button[data-image]");
 const detailsImage = document.querySelector(".details-image");
 
+// farvemenu
+const detailColors = document.querySelector(".detail-colors");
+const colorDetailButton = document.querySelector('.detail-button[data-image-class="color-image"]');
+
+// jeg bruger .detail-color-options .bundle-color, så jeg udelukkende rammer farveknapperne i detaljemenuen og ikke dem i mersalgssektionen
+const detailColorButtons = document.querySelectorAll(".detail-color-options .bundle-color");
+const detailColorName = document.querySelector(".detail-color-name");
+
 // lukke knap til detaljemenuen
 const closeDetails = document.querySelector(".close-details");
 
@@ -24,9 +32,10 @@ function resetDetails() {
     detailsImage.src = "Images/produktBilleder/sageGreenFlyvende.png";
     detailsImage.alt = "Svævende Lumina ONE i Sage Green";
 
-    // skjuler lukke knappen og navigationen når details resettes
+    // skjuler farvemenuen, lukke knappen og navigationen når details resettes
     closeDetails.hidden = true;
     detailsNavigation.hidden = true;
+    detailColors.hidden = true;
 }
 
 // opdaterer navigationspilene
@@ -62,6 +71,11 @@ detailButtons.forEach(function (button) {
             detailsImage.classList.add(button.dataset.imageClass);
             closeDetails.hidden = false;
             updateNavigation(button);
+
+            // viser farvepanelet, hvis farvedetaljen er valgt
+            if (button.dataset.imageClass === "color-image") {
+            detailColors.hidden = false;
+            }
 
         }
     });
@@ -99,6 +113,34 @@ detailNext.addEventListener("click", function () {
     if (activeIndex >= 0 && activeIndex < detailButtons.length - 1) {
         detailButtons[activeIndex + 1].click(); // aktiverer næste knap (+1)
     }
+});
+
+
+
+// FARVESKIFT I DETALJEMENUEN
+detailColorButtons.forEach(function (button) { // forEach gennemgår de 4 knapper
+
+    button.addEventListener("click", function () {
+
+        // fjerner markeringen fra alle farveknapper
+        detailColorButtons.forEach(function (colorButton) {
+            colorButton.classList.remove("active");
+            colorButton.setAttribute("aria-pressed", "false");
+        });
+
+        // markerer den valgte farveknap
+        button.classList.add("active"); 
+        button.setAttribute("aria-pressed", "true");
+
+        // skifter produktbillede og farvens navn
+        detailsImage.src = button.dataset.image;
+        detailColorName.textContent = button.getAttribute("aria-label");
+        detailsImage.alt = "Lumina ONE i " + detailColorName.textContent;
+
+        // gemmer den valgte farve til næste åbning af farvepanelet
+        colorDetailButton.dataset.image = button.dataset.image;
+        colorDetailButton.dataset.alt = detailsImage.alt;
+    });
 });
 
 

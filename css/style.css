@@ -414,7 +414,34 @@ body {
 }
 
 /* farver */
+/* påvirker udelukkende farveknapperne i detaljemenuen, fordi jeg specificerer, at de skal befinde sig inde i .detail-color-options */
+.detail-color-options .bundle-color {
+    width: 40px;
+    height: 40px;
+}
 
+/* sikrer, at det åbne farvepanel erstatter den oprindelige farve-knap, frem for at begge vises samtidig */
+.detail-button[data-image-class="color-image"].active {
+    display: none;
+}
+
+/* styling af den åbne farvemenu */
+.detail-colors {
+    width: 100%;
+    max-width: 590px;
+    box-sizing: border-box;
+    background-color: var(--color-backgroundwhite);
+    border-radius: 50px;
+    padding: 36px;
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+.detail-colors p {
+    margin: 0 0 24px;
+}
 
 /* musik uden afbrydelser */
 .details-image.battery-image {
@@ -423,25 +450,20 @@ body {
     transform: none;
 }
 
-/* klar til udendørslivet */
-.details-image.water-image {
-    align-self: end;
-    justify-self: end;
-    transform: none;
-}
-
-/* kraftfuld lyd */
-.details-image.sound-image {
-    align-self: end;
-    justify-self: end;
-    transform: none;
-}
-
-/* bærbart design */
+/* klar til udendørslivet, kraftfuld lyd, bærbart design, farvemenu */
+.details-image.water-image,
+.details-image.sound-image,
 .details-image.portable-image {
     align-self: end;
     justify-self: end;
     transform: none;
+}
+
+/* farvemenu billede */
+.details-image.color-image {
+    align-self: end; /* fastlåser billedet til bundens kant */
+    transform: translateX(-20%) scale(1.15);
+    transform-origin: bottom center;
 }
 
 
@@ -814,8 +836,9 @@ body {
     margin: 0 0 20px;
 }
 
-/* farveknapperne i mersalgs sektionen */
-.bundle-colors {
+/* farveknapperne i mersalgs sektionen og farveskiftemenuen */
+.bundle-colors,
+.detail-color-options {
     display: flex;
     justify-content: center;
     align-items: center;
