@@ -1,3 +1,7 @@
+/* ============================================================================================
+    04. INTERAKTIV DETALJEMENU
+============================================================================================= */
+
 // billeder til detaljemenuen
 const detailButtons = document.querySelectorAll(".detail-button[data-image]");
 const detailsImage = document.querySelector(".details-image");
@@ -74,7 +78,7 @@ detailButtons.forEach(function (button) {
 
             // viser farvepanelet, hvis farvedetaljen er valgt
             if (button.dataset.imageClass === "color-image") {
-            detailColors.hidden = false;
+                detailColors.hidden = false;
             }
 
         }
@@ -116,7 +120,6 @@ detailNext.addEventListener("click", function () {
 });
 
 
-
 // FARVESKIFT I DETALJEMENUEN
 detailColorButtons.forEach(function (button) { // forEach gennemgår de 4 knapper
 
@@ -143,9 +146,10 @@ detailColorButtons.forEach(function (button) { // forEach gennemgår de 4 knappe
     });
 });
 
+/* ============================================================================================
+    05. AMBIENT LIGHTING
+============================================================================================= */
 
-
-// SCROLL-ANIMATION TIL AMBIENT LIGHTING SEKTION
 const ambientModes = document.querySelectorAll(".ambient-mode");
 
 // registrerer, når et tekstafsnit kommer ind i brugerens synsfelt
@@ -173,9 +177,10 @@ ambientModes.forEach(function (mode) {
     ambientObserver.observe(mode);
 });
 
+/* ============================================================================================
+    06. ANMELDELSESKARUSSEL
+============================================================================================= */
 
-
-// ANMELDELSESKARRUSEL SEKTION
 const reviewsTrack = document.querySelector(".reviews-track");
 const reviewSlides = document.querySelectorAll(".review-slide");
 const reviewPrev = document.querySelector(".review-prev"); // knap til at navigere til forrige anmeldelse
@@ -256,27 +261,10 @@ reviewNext.addEventListener("click", function () {
     slideReview(1);
 });
 
+/* ============================================================================================
+    08. MERSALGSSEKTION
+============================================================================================= */
 
-
-// DET FÅR DU MED SEKTIONS SCROLL-ANIMATION
-const unboxingImages = document.querySelector(".unboxing-images");
-
-const unboxingObserver = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-        if (entry.intersectionRatio >= 0.4) {
-            entry.target.classList.add("visible"); // når mindst 40% (derfor 0.4) af containeren er synlig, tilføjes visible, og billederne svæver op
-        } else {
-            entry.target.classList.remove("visible"); // når mindre end 40% synlig remover den
-        }
-    });
-}, { threshold: 0.4 });
-
-unboxingImages.classList.add("animate");
-unboxingObserver.observe(unboxingImages);
-
-
-
-// FARVESKIFT I MERSALGSSEKTIONEN
 // .bundle-colors .bundle-color, så jeg ikke påvirker farveknapperne i detaljemenuen
 const bundleColorButtons = document.querySelectorAll(".bundle-colors .bundle-color");
 const bundleImage = document.querySelector(".bundle-images img");
@@ -303,3 +291,22 @@ bundleColorButtons.forEach(function (button) {
         bundleImage.alt = "To Lumina ONE i " + bundleColorName.textContent;
     });
 });
+
+/* ============================================================================================
+    10. DET FÅR DU MED
+============================================================================================= */
+
+const unboxingImages = document.querySelector(".unboxing-images");
+
+const unboxingObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+        if (entry.intersectionRatio >= 0.4) {
+            entry.target.classList.add("visible"); // når mindst 40% (derfor 0.4) af containeren er synlig, tilføjes visible, og billederne svæver op
+        } else {
+            entry.target.classList.remove("visible"); // når mindre end 40% synlig remover den
+        }
+    });
+}, { threshold: 0.4 });
+
+unboxingImages.classList.add("animate");
+unboxingObserver.observe(unboxingImages);
