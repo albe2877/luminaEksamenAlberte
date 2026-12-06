@@ -1476,7 +1476,6 @@ body {
 
 .details-image {
     grid-row: 1; /* placere billedet i det første row i griddet, så det placeres før knapperne */
-    width: 100%;
     max-width: 80%;
     transform: none;
 }
@@ -1553,12 +1552,9 @@ body {
 
 .ambient-section {
     background-image: url("../Images/produktBilleder/ambientLightingMobile.png"); /* flippet billede for at tilpasse designet bedre til mobil versionen */
-    background-color: var(--color-black);
     background-size: 150% auto;
     background-position: left bottom; /* fastholder billedets venstre kant, hvor højtaleren befinder sig på det flippede billede */
     min-height: auto;
-    margin-top: 0; /* da vi har lavet gradienten med en baggrund i tidligere sektion istedet for førhenværende løsning */
-    padding-top: 0;
     padding-bottom: 120px;
 }
 
@@ -1758,7 +1754,6 @@ body {
 
 /* tekst */
 .bundle-content h2 {
-    font-size: 28px;
     margin-bottom: 24px;
 }
 
@@ -1773,7 +1768,6 @@ body {
 }
 
 .bundle-price {
-    font-size: 28px;
     margin-bottom: 12px;
 }
 
@@ -1861,10 +1855,6 @@ body {
 
 .specification-content {
     padding: var(--spacing-small) 6px 22px;
-}
-
-.specification-content h3 {
-    font-size: 20px;
 }
 
 .specification-content p {
