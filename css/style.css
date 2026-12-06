@@ -1438,7 +1438,7 @@ body {
 .details-image {
     grid-row: 1; /* placere billedet i det første row i griddet, så det placeres før knapperne */
     width: 100%;
-    max-width: 280px;
+    max-width: 80%;
     transform: none;
 }
 
