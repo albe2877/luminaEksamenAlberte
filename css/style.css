@@ -1,5 +1,8 @@
+/* ============================================================================================
+    00. DESIGN SYSTEM OG FÆLLES STYLING
+============================================================================================= */
+
 :root {
-    /* design system */
 
     /* farver */
     --color-purewhite: #ffffff;
@@ -63,7 +66,6 @@
     filter: invert(1);
 }
 
-
 body {
     /* generel styling af siden */
     background-color: var(--color-backgroundwhite);
@@ -71,8 +73,9 @@ body {
 
 }
 
-
-
+/* ============================================================================================
+    01. TOP BAR
+============================================================================================= */
 
 .top-bar {
     /* top promo-bar */
@@ -125,9 +128,10 @@ body {
     width: auto;
 }
 
+/* ============================================================================================
+    02. TOP MENU
+============================================================================================= */
 
-
-/* top menu sektion */
 .topmenu {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -169,8 +173,10 @@ body {
     width: 28px;
 }
 
+/* ============================================================================================
+    03. HERO SEKTION
+============================================================================================= */
 
-/* hero sektion */
 .hero {
     display: grid;
     grid-template-columns: 2fr 3fr;
@@ -210,7 +216,6 @@ body {
     opacity: 0.75;
 }
 
-
 /* baggrunds gradients i hero sektionen */
 .hero-background {
     background:
@@ -222,8 +227,10 @@ body {
     margin-bottom: -200px; /* sikrer, at hero baggrunden overlapper den næste sektion */
 }
 
+/* ============================================================================================
+    04. INTERAKTIV DETALJEMENU
+============================================================================================= */
 
-/* interaktiv detaljemenu */
 .product-details {
     padding: 26px;
     position: relative;
@@ -324,7 +331,6 @@ body {
     display: block;
 }
 
-
 /* STYLING AF LUKKEKRYDS I DETALJEMENUEN */
 .close-details {
     position: absolute;
@@ -358,7 +364,6 @@ body {
 .close-details:focus-visible {
     background-color: color-mix(in srgb, var(--color-black) 10%, var(--color-backgroundwhite));
 }
-
 
 /* STYLING AF NAVIGATIONSPILENE I DETALJEMENUEN */
 .details-navigation {
@@ -402,8 +407,6 @@ body {
     opacity: 0.3;
     cursor: not-allowed;
 }
-
-
 
 /* STYLING AF BILLEDERNE I DETALJEMENUEN */
 .details-image {
@@ -466,9 +469,10 @@ body {
     transform-origin: bottom center;
 }
 
+/* ============================================================================================
+    05. AMBIENT LIGHTING
+============================================================================================= */
 
-
-/* AMBIENT LIGHTING SEKTION */
 .ambient-section {
     background-image: url("../Images/produktBilleder/ambientLighting.png");
     background-size: 100% auto;
@@ -553,9 +557,10 @@ body {
     transform: translateY(0);
 }
 
+/* ============================================================================================
+    06. ANMELDELSESKARUSSEL
+============================================================================================= */
 
-
-/* ANMELDELSESSEKTION */
 .reviews-section {
     background-color: var(--color-purewhite);
     padding: 96px var(--spacing-medium) var(--spacing-medium);
@@ -681,9 +686,10 @@ body {
     border-radius: 24px;
 }
 
+/* ============================================================================================
+    07. UGC-GALLERI
+============================================================================================= */
 
-
-/* UGC-GALLERI SEKTION */
 .ugc-section {
     padding: 90px var(--spacing-medium);
     padding-bottom: 78px;
@@ -772,9 +778,10 @@ body {
     max-width: 77%;
 }
 
+/* ============================================================================================
+    08. MERSALGSSEKTION
+============================================================================================= */
 
-
-/* MERSALGS SEKTION */
 .bundle-section {
     margin: 0 var(--spacing-small);
     padding-bottom: 78px;
@@ -877,9 +884,10 @@ body {
     outline: 2px solid var(--color-black); /* outline laver kanten omkring farveknappen, så der ikke er en farvet ring rundt om knappen når man ikke hover */
 }
 
+/* ============================================================================================
+    09. SOCIAL CONNECT
+============================================================================================= */
 
-
-/* APPSEKTION */
 .app-section {
     padding: 0 var(--spacing-medium) 156px;
 }
@@ -956,9 +964,10 @@ body {
     bottom: -60px;
 }
 
+/* ============================================================================================
+    10. DET FÅR DU MED
+============================================================================================= */
 
-
-/* DET FÅR DU MED SEKTION */
 .unboxing-section {
     display: grid;
     grid-template-columns: 2fr 1fr;
@@ -1047,8 +1056,6 @@ body {
     font-size: 12px;
 }
 
-
-
 /* DET FÅR DU MED SCROLL-ANIMATION */
 /* bevælgelser udregnet vha. AI */
 .unboxing-images.animate img {
@@ -1074,8 +1081,6 @@ body {
 .unboxing-images.animate:not(.visible) .unboxing-guide {
     transform: translateY(35%);
 }
-
-
 
 /* FÆLLES GRADIENT BAGGRUND TIL LIFESTYLE SEKTIONERNE */
 /* placeringer fundet vha. AI */
@@ -1107,9 +1112,10 @@ body {
         var(--color-backgroundwhite);
 }
 
+/* ============================================================================================
+    11. TEKNISKE SPECIFIKATIONER
+============================================================================================= */
 
-
-/* TEKNISKE SPECIFIKATIONER SEKTION */
 .specifications-section {
     background-color: var(--color-purewhite);
     margin: 0 var(--spacing-small);
@@ -1201,8 +1207,6 @@ body {
     margin-top: 32px;
 }
 
-
-
 /* LINEAR GRADIENT BAGGRUND */
 .footer-background {
     background: linear-gradient(
@@ -1215,9 +1219,10 @@ body {
     padding-top: 100px;
 }
 
+/* ============================================================================================
+    12. FOOTER
+============================================================================================= */
 
-
-/* FOOTER STYLING */
 .site-footer {
     padding: 136px var(--spacing-medium) 136px;
     color: var(--color-black);
@@ -1324,12 +1329,10 @@ body {
 
 
 
+/* ============================================================================================
+    00. MOBIL OG TABLET – MEDIA QUERY
+============================================================================================= */
 
-
-
-
-
-/* RESPONSIVITET */
 /* media query tilpasser designet når der er tale om skærmbredder på 1024px og derunder */
 @media (max-width: 1024px) {
 
@@ -1346,9 +1349,10 @@ body {
     font-size: 18px;
 }
 
+/* ============================================================================================
+    01. TOP BAR - MOBIL
+============================================================================================= */
 
-
-/* topbar mobil ver. */
 .top-bar {
     justify-content: center;
     padding: 12px var(--spacing-small);
@@ -1371,9 +1375,10 @@ body {
     display: none;
 }
 
+/* ============================================================================================
+    02. TOP MENU - MOBIL
+============================================================================================= */
 
-
-/* topmenu mobil ver. */
 .topmenu {
     padding: 12px var(--spacing-small);
 }
@@ -1406,9 +1411,10 @@ body {
     width: 24px;
 }
 
+/* ============================================================================================
+    03. HERO SEKTION - MOBIL
+============================================================================================= */
 
-
-/* hero sektion mobil ver. */
 .hero {
     grid-template-columns: 1fr;
     gap: 32px;
@@ -1437,8 +1443,6 @@ body {
     transform: none;
 }
 
-
-
 /* baggrund gradient mobil ver. */
 /* gradient rækkefølge: x-placering, y-placering, fuld farve og gennemsigtigt slutpunkt */
 .hero-background {
@@ -1450,9 +1454,10 @@ body {
         var(--color-backgroundwhite);
 }
 
+/* ============================================================================================
+    04. INTERAKTIV DETALJEMENU - MOBIL
+============================================================================================= */
 
-
-/* interaktiv detaljemenu mobil ver. */
 .product-details {
     padding: var(--spacing-small); /* skaber en linear gradient baggrund, der blender ind i næste sektion */
     background: linear-gradient(
@@ -1542,9 +1547,10 @@ body {
     transform: translateX(-15%);
 }
 
+/* ============================================================================================
+    05. AMBIENT LIGHTING - MOBIL
+============================================================================================= */
 
-
-/* ambient lighting sektion mobil ver. */
 .ambient-section {
     background-image: url("../Images/produktBilleder/ambientLightingMobile.png"); /* flippet billede for at tilpasse designet bedre til mobil versionen */
     background-color: var(--color-black);
@@ -1591,9 +1597,10 @@ body {
     font-size: 18px;
 }
 
+/* ============================================================================================
+    06. ANMELDELSESKARUSSEL - MOBIL
+============================================================================================= */
 
-
-/* anmeldelses sektion mobil ver. */
 .reviews-section {
     padding: var(--spacing-large) var(--spacing-medium) var(--spacing-medium);
 }
@@ -1656,9 +1663,10 @@ body {
     border-radius: 16px;
 }
 
+/* ============================================================================================
+    07. UGC-GALLERI - MOBIL
+============================================================================================= */
 
-
-/* ugc galleri sektion mobil ver. */
 .ugc-section {
     padding: var(--spacing-large) var(--spacing-medium);
 }
@@ -1724,9 +1732,10 @@ body {
     max-width: 100%;
 }
 
+/* ============================================================================================
+    08. MERSALGSSEKTION - MOBIL
+============================================================================================= */
 
-
-/* mersalgs sektion mobil ver. */
 .bundle-section {
     padding-bottom: var(--spacing-large);
 }
@@ -1768,9 +1777,10 @@ body {
     margin-bottom: 12px;
 }
 
+/* ============================================================================================
+    09. SOCIAL CONNECT - MOBIL
+============================================================================================= */
 
-
-/* app sektion mobil ver. */
 .app-section {
     padding: 0 var(--spacing-medium) 0px;
 }
@@ -1821,9 +1831,10 @@ body {
     bottom: 0;
 }
 
+/* ============================================================================================
+    10. DET FÅR DU MED - MOBIL
+============================================================================================= */
 
-
-/* det får du med sektion mobil ver. */
 .unboxing-section {
     grid-template-columns: 1fr; /* indhold stackes over hinanden istedet for ved siden af */
     gap: var(--spacing-large);
@@ -1844,9 +1855,10 @@ body {
     font-size: 18px;
 }
 
+/* ============================================================================================
+    11. TEKNISKE SPECIFIKATIONER - MOBIL
+============================================================================================= */
 
-
-/* tekniske specifikationer mobil ver. */
 .specification-content {
     padding: var(--spacing-small) 6px 22px;
 }
@@ -1879,9 +1891,10 @@ body {
     margin-top: 28px;
 }
 
+/* ============================================================================================
+    12. FOOTER - MOBIL
+============================================================================================= */
 
-
-/* footer mobil ver. */
 /* overordnet layout */
 .site-footer {
     padding: var(--spacing-large) var(--spacing-medium);
@@ -1926,7 +1939,6 @@ body {
     overflow-wrap: anywhere; /* tillader lange ord at blive brudt for at undgå overflow */
 }
 
-
 /* copyright og juridiske links */
 .footer-bottom {
     flex-direction: column; /* placerer copyright og juridiske links under hinanden */
@@ -1945,8 +1957,6 @@ body {
     flex-wrap: wrap; /* tillader links at rykke ned på næste linje */
     gap: 16px;
 }
-
-
 
 /* baggrundsgradient mobil ver. */
 .lifestyle-background {
@@ -1979,15 +1989,17 @@ body {
 
 
 
-
-
-
-
+/* ============================================================================================
+    00. SUPPLERENDE TABLET TILPASNING
+============================================================================================= */
 
 /* få rettelser til tablet version - nedre og øvre px grænse bestemt vha. AI */
 @media (min-width: 600px) and (max-width: 1024px) {
 
-/* ambient lighting sektion tablet ver. */
+/* ============================================================================================
+    05. AMBIENT LIGHTING - TABLET
+============================================================================================= */
+
 .ambient-section {
     background-size: 100% auto;
     background-position: left bottom;
