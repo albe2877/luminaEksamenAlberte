@@ -1945,3 +1945,28 @@ body {
         var(--color-backgroundwhite);
 }
 }
+
+
+
+
+
+
+
+
+
+
+/* få rettelser til tablet version - nedre og øvre px grænse bestemt vha. AI */
+@media (min-width: 600px) and (max-width: 1024px) {
+
+/* ambient lighting sektion tablet ver. */
+.ambient-section {
+    background-size: 100% auto;
+    background-position: left bottom;
+    
+    /* responsiv beregning fundet vha. AI, som tager udgangspunkt i
+    427.2px ved en skærmbredde på 768px
+    paddingen øges eller mindskes i takt med skærmbredden for at
+    kompensere for baggrundsbilledets skalering */
+    padding-bottom: calc(427.2px + (100vw - 768px) * 1.5); /* fundet vha. AI */
+}
+}
