@@ -185,7 +185,7 @@ body {
     align-items: center;
     gap: 24px;
     font-family: var(--font-heading);
-    font-size: 18px
+    font-size: 18px;
 }
 
 .logo {
@@ -1032,7 +1032,7 @@ body {
 /* styling af tekst indholdet */
 .unboxing-content {
     justify-self: center;
-    transform:translateX(14%)
+    transform:translateX(14%);
 }
 
 .unboxing-content h2 {
