@@ -273,3 +273,33 @@ const unboxingObserver = new IntersectionObserver(function (entries) {
 
 unboxingImages.classList.add("animate");
 unboxingObserver.observe(unboxingImages);
+
+
+
+// FARVESKIFT I MERSALGSSEKTIONEN
+// .bundle-colors .bundle-color, så jeg ikke påvirker farveknapperne i detaljemenuen
+const bundleColorButtons = document.querySelectorAll(".bundle-colors .bundle-color");
+const bundleImage = document.querySelector(".bundle-images img");
+const bundleColorName = document.querySelector(".bundle-color-name");
+
+// samme koncept som i tidligere farvemenu
+bundleColorButtons.forEach(function (button) {
+
+    button.addEventListener("click", function () {
+
+        // fjerner markeringen fra alle farveknapper
+        bundleColorButtons.forEach(function (colorButton) {
+            colorButton.classList.remove("active");
+            colorButton.setAttribute("aria-pressed", "false");
+        });
+
+        // markerer den valgte farveknap
+        button.classList.add("active");
+        button.setAttribute("aria-pressed", "true");
+
+        // skifter produktbillede og farvens navn
+        bundleImage.src = button.dataset.image;
+        bundleColorName.textContent = button.getAttribute("aria-label");
+        bundleImage.alt = "To Lumina ONE i " + bundleColorName.textContent;
+    });
+});
