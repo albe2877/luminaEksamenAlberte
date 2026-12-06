@@ -31,6 +31,46 @@
     --button-padding: 22px 38px;
 }
 
+/* fælles styling af farveknapper i detaljemenuen og mersalgssektionen */
+.bundle-colors,
+.detail-color-options {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.bundle-color {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.sage-green {
+    background-color: var(--color-sagegreen);
+}
+
+.moonlight-white {
+    background-color: var(--color-moonlightwhite);
+}
+
+.lavender-mist {
+    background-color: var(--color-lavendermist);
+}
+
+.dusty-rose {
+    background-color: var(--color-dustyrose);
+}
+
+.bundle-color.active,
+.bundle-color:hover {
+    outline: 2px solid var(--color-black); /* outline laver kanten omkring farveknappen, så der ikke er en farvet ring rundt om knappen når man ikke hover */
+}
+
 /* faste regler for knapper */
 .button {
     display: inline-flex;
@@ -232,7 +272,7 @@ body {
 ============================================================================================= */
 
 .product-details {
-    padding: 26px;
+    padding: var(--spacing-small);
     position: relative;
     z-index: 1;
     background: linear-gradient(
@@ -268,10 +308,10 @@ body {
     display: flex;
     align-items: center;
     gap: 24px;
-    padding: 22px 38px;
+    padding: var(--button-padding);
     background-color: var(--color-backgroundwhite);
     border: none;
-    border-radius: 100px;
+    border-radius: var(--button-radius);
     font-family: var(--font-heading);
     font-size: 20px;
     font-weight: 300;
@@ -843,47 +883,6 @@ body {
     margin: 0 0 20px;
 }
 
-/* farveknapperne i mersalgs sektionen og farveskiftemenuen */
-.bundle-colors,
-.detail-color-options {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 16px;
-}
-
-.bundle-color {
-    width: 28px;
-    height: 28px;
-    padding: 0;
-    border: 0;
-    border-radius: 50%;
-    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
-    cursor: pointer;
-    transition: border-color 0.3s;
-}
-
-.sage-green {
-    background-color: var(--color-sagegreen);
-}
-
-.moonlight-white {
-    background-color: var(--color-moonlightwhite);
-}
-
-.lavender-mist {
-    background-color: var(--color-lavendermist);
-}
-
-.dusty-rose {
-    background-color: var(--color-dustyrose);
-}
-
-.bundle-color.active,
-.bundle-color:hover {
-    outline: 2px solid var(--color-black); /* outline laver kanten omkring farveknappen, så der ikke er en farvet ring rundt om knappen når man ikke hover */
-}
-
 /* ============================================================================================
     09. SOCIAL CONNECT
 ============================================================================================= */
@@ -1224,7 +1223,7 @@ body {
 ============================================================================================= */
 
 .site-footer {
-    padding: 136px var(--spacing-medium) 136px;
+    padding: 136px var(--spacing-medium);
     color: var(--color-black);
     font-family: var(--font-body);
 }
@@ -1459,7 +1458,6 @@ body {
 ============================================================================================= */
 
 .product-details {
-    padding: var(--spacing-small); /* skaber en linear gradient baggrund, der blender ind i næste sektion */
     background: linear-gradient(
         to bottom,
         transparent 0px,
@@ -1470,7 +1468,7 @@ body {
 .details-container {
     grid-template-columns: 1fr;
     min-height: auto; /* fjerner den tidligere fastlagte højde på sektionen */
-    padding: var(--spacing-small) var(--spacing-small);
+    padding: var(--spacing-small);
     gap: 24px;
 }
 
@@ -1488,7 +1486,6 @@ body {
 
 .detail-button {
     font-size: 18px;
-    padding: 18px 26px;
     gap: 16px;
     max-width: 100%;
     text-align: left;
@@ -1776,7 +1773,7 @@ body {
 ============================================================================================= */
 
 .app-section {
-    padding: 0 var(--spacing-medium) 0px;
+    padding: 0 var(--spacing-medium);
 }
 
 .app-section h2 {
@@ -1992,7 +1989,6 @@ body {
 
 .ambient-section {
     background-size: 100% auto;
-    background-position: left bottom;
     
     /* responsiv beregning fundet vha. AI, som tager udgangspunkt i
     427.2px ved en skærmbredde på 768px
