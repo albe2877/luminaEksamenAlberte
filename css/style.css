@@ -418,22 +418,30 @@ body {
 
 /* musik uden afbrydelser */
 .details-image.battery-image {
-    transform: translate(-2%, -4%) scale(1.06);
+    align-self: start;
+    justify-self: end;
+    transform: none;
 }
 
 /* klar til udendørslivet */
 .details-image.water-image {
-    transform: translate(-2%, 6%) scale(1.06);
+    align-self: end;
+    justify-self: end;
+    transform: none;
 }
 
 /* kraftfuld lyd */
 .details-image.sound-image {
-    transform: translate(-8%, 8%) scale(1.16);
+    align-self: end;
+    justify-self: end;
+    transform: none;
 }
 
 /* bærbart design */
 .details-image.portable-image {
-    transform: translate(-6%, 12%) scale(1.12);
+    align-self: end;
+    justify-self: end;
+    transform: none;
 }
 
 
@@ -1491,20 +1499,11 @@ body {
     display: none;
 }
 
-/* resetter alle billederne, før jeg manuelt placere dem til mobil versionen */
-.details-image.battery-image,
-.details-image.water-image,
-.details-image.sound-image,
-.details-image.portable-image {
-    transform: none;
-}
-
 /* placering af de enkelte billeder */
 /* musik uden afbrydelser */
 .details-image.battery-image {
     max-width: none;
     width: calc(100% + 32px); /* gør billedet lige så bredt som den hvide container, inklusive dens vandrette padding på 16px i hver side */
-    justify-self: end; /* placering mod højre */
     transform: translate(16px, -16px); /* flytter billedet det sidste stykke ud over containerens padding */
 }
 
@@ -1512,7 +1511,6 @@ body {
 .details-image.sound-image, .details-image.water-image, .details-image.portable-image {
     max-width: none;
     width: calc(100% + 32px);
-    justify-self: end;
     transform: translateX(16px);
 }
 
