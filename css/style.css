@@ -1537,6 +1537,11 @@ body {
     transform: translateX(16px);
 }
 
+/* farvevalgs billede */
+.details-image.color-image {
+    transform: translateX(-15%);
+}
+
 
 
 /* ambient lighting sektion mobil ver. */
