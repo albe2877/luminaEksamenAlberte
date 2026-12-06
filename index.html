@@ -113,11 +113,58 @@
 
         <article class="details-menu">
 
-            <!-- farver -->
-            <button class="detail-button" type="button">
-                <span class="color-dot"></span>
-                Farver
-            </button>
+<!-- farver -->
+<button class="detail-button" type="button"
+    data-image="Images/produktBilleder/farveMenuSageGreen.png"
+    data-image-class="color-image"
+    data-alt="Lumina ONE i Sage Green"
+    aria-expanded="false">
+
+    <span class="color-dot"></span>
+    <span class="detail-title">Farver</span>
+</button>
+
+<!-- åbent farvevalg -->
+<div class="detail-colors" hidden> <!-- hidden skjuler farvevalget i starttilstanden -->
+    <p>
+        Farver. Vælg imellem 4 mulige farver.
+        Lumina ONE er her vist i
+        <span class="detail-color-name">Sage Green</span>. <!-- span classen gør at dette tekst kan ændres med js -->
+    </p>
+
+    <!-- aria-label giver farveknapperne et navn selvom de ikke har nogen tekst -->
+    <!-- aria-pressed fortæller hvilken farve der er valgt -->
+     
+    <div class="detail-color-options">
+        <button class="bundle-color sage-green active"
+            type="button"
+            aria-label="Sage Green"
+            aria-pressed="true"
+            data-image="Images/produktBilleder/farveMenuSageGreen.png">
+        </button>
+
+        <button class="bundle-color moonlight-white"
+            type="button"
+            aria-label="Moonlight White"
+            aria-pressed="false"
+            data-image="Images/produktBilleder/farveMenuMoonlightWhite.png">
+        </button>
+
+        <button class="bundle-color lavender-mist"
+            type="button"
+            aria-label="Lavender Mist"
+            aria-pressed="false"
+            data-image="Images/produktBilleder/farveMenuLavenderMist.png">
+        </button>
+
+        <button class="bundle-color dusty-rose"
+            type="button"
+            aria-label="Dusty Rose"
+            aria-pressed="false"
+            data-image="Images/produktBilleder/farveMenuDustyRose.png">
+        </button>
+    </div>
+</div>
 
             <!-- musik uden afbrydelser -->
             <button class="detail-button" type="button"
