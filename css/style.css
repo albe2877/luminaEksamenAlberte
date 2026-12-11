@@ -656,7 +656,7 @@ body {
         }
 
         .review-slide {
-            flex: 0 0 100%;
+            flex: 0 0 100%; /* flex-grow, flex-shrink, flex-basis */
             min-width: 0;
             display: grid;
             grid-template-columns: 1fr 1fr;
