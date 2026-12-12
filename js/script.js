@@ -189,31 +189,35 @@ const reviewSlides = document.querySelectorAll(".review-slide");
 const reviewPrev = document.querySelector(".review-prev"); // knap til at navigere til forrige anmeldelse
 const reviewNext = document.querySelector(".review-next"); // knap til at navigere til næste anmeldelse
 
-// kopierer den første og sidste anmeldelse for bedre flow i den uendelige karrusel effekt
+// kopierer den første og sidste anmeldelse for en seamless looping karrusel uden synlige hop eller afbrydelser
+// cloneNode(true) kloner et element og alle dens underliggende elementer
 const firstClone = reviewSlides[0].cloneNode(true);
 const lastClone = reviewSlides[reviewSlides.length - 1].cloneNode(true);
 
 reviewsTrack.append(firstClone); // indsætter et element som det sidste barn af reviewsTrack
 reviewsTrack.prepend(lastClone); // indsætter et element som det første barn af reviewsTrack
 
-let reviewIndex = 1; // 1, da 0 er den klonede kopi
+// karrusellens tilstand når siden indlæses
+// fortæller js hvilken position karrusellen befinder sig på
+let reviewIndex = 1; // 1, da 0 nu er den klonede kopi
 let isSliding = false;
 
+// rykker karrusellen
 reviewsTrack.style.transition = "none";
 reviewsTrack.style.transform = "translateX(-100%)";
 
-// bevæger karrusellen i den valgte retning
-function slideReview(direction) {
+// funktion der bevæger karrusellen i den valgte retning
+function slideReview(direction) { // direction kommer nede fra reviewPrev- og Next
 
     if (isSliding) {
-        return;
+        return; // funktionen udføres ikke, hvis den allerede er igang
     }
 
     isSliding = true;
 
     reviewIndex = reviewIndex + direction;
 
-    reviewsTrack.style.transition = "";
+    reviewsTrack.style.transition = ""; // tidligere js regel erstattes med oprindelig css
 
     reviewsTrack.style.transform =
         `translateX(-${reviewIndex * 100}%)`;
@@ -222,11 +226,11 @@ function slideReview(direction) {
 // nulstiller positionen usynligt, når vi når en kopi
 function finishReviewSlide() {
 
-    if (reviewIndex === 0) {
+    if (reviewIndex === 0) { // 0 = klon af sidste
 
         reviewsTrack.style.transition = "none";
 
-        reviewIndex = reviewSlides.length;
+        reviewIndex = reviewSlides.length; // reviewSlides er stadig de 3 originaler
 
     } else if (reviewIndex === reviewSlides.length + 1) {
 
@@ -236,15 +240,16 @@ function finishReviewSlide() {
     }
 
     reviewsTrack.style.transform =
-        `translateX(-${reviewIndex * 100}%)`;
+        `translateX(-${reviewIndex * 100}%)`; // udfører positionsskiftet der lige er udregnet
 
     // sikrer, at browseren registrerer nulstillingen inden den næste animation starter
+    // void betyder, at man ikke skal bruge den værdi, der returneres
     void reviewsTrack.offsetWidth;
 
     isSliding = false;
 }
 
-// registrerer når sliding-animationen er færdig
+// lytter efter afslutningen på en CSS-transition
 reviewsTrack.addEventListener("transitionend", function (event) {
 
     if (event.target === reviewsTrack &&
