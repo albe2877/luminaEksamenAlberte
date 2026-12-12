@@ -45,7 +45,7 @@ function resetDetails() {
 // funktion med formål at finde ud af hvorvidt en detaljeknap ligger først eller sidst i rækken
 function updateNavigation(button) {
 
-    // NodeList kan ikke indexOf()
+    // NodeList kan ikke indexOf(), derfor Array.from, da vi skal bestemme den aktuelle detaljeknaps index nummer
     const activeIndex = Array.from(detailButtons).indexOf(button); // .indexOf(button) kaldes senere
 
     detailPrev.disabled = activeIndex === 0;
@@ -54,7 +54,7 @@ function updateNavigation(button) {
     detailsNavigation.hidden = false;
 }
 
-// gennemgår alle detaljeknapperne
+// funktionen gælder alle detaljeknapperne
 detailButtons.forEach(function (button) {
 
     button.addEventListener("click", function () {
