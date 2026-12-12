@@ -155,29 +155,29 @@ detailColorButtons.forEach(function (button) { // forEach gennemgår de 4 knappe
 
 const ambientModes = document.querySelectorAll(".ambient-mode");
 
-// registrerer, når et tekstafsnit kommer ind i brugerens synsfelt
+// en observer, som registrerer, når et element kommer ind i brugerens viewport
 const ambientObserver = new IntersectionObserver(function (entries) {
 
     entries.forEach(function (entry) {
 
         if (entry.isIntersecting) {
 
-            entry.target.classList.add("visible");
+            entry.target.classList.add("visible"); // tilføjer klassen visible og dens CSS
 
             ambientObserver.unobserve(entry.target);
         }
     });
 
 }, {
-    threshold: 0.3
+    threshold: 0.3 // synlighedsprocent
 });
 
-// tilføjer animationen til hver lysindstilling
+// tilføjer klassen animate og dermed css til hver sektion
 ambientModes.forEach(function (mode) {
 
     mode.classList.add("animate");
 
-    ambientObserver.observe(mode);
+    ambientObserver.observe(mode); // fortæller observeren hvad den skal observere
 });
 
 /* ============================================================================================
@@ -309,7 +309,7 @@ const unboxingImages = document.querySelector(".unboxing-images");
 const unboxingObserver = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
         if (entry.intersectionRatio >= 0.4) {
-            entry.target.classList.add("visible"); // når mindst 40% (derfor 0.4) af containeren er synlig, tilføjes visible, og billederne svæver op
+            entry.target.classList.add("visible"); // når mindst 40% (derfor 0.4) af containeren er synlig, tilføjes klassen .visible og dens CSS
         } else {
             entry.target.classList.remove("visible"); // når mindre end 40% synlig remover den
         }
