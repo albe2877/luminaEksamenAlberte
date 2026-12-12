@@ -2,9 +2,10 @@
     04. INTERAKTIV DETALJEMENU
 ============================================================================================= */
 
+// navngivning og referering af variabler
 // billeder til detaljemenuen
 const detailButtons = document.querySelectorAll(".detail-button[data-image]");
-const detailsImage = document.querySelector(".details-image");
+const detailsImage = document.querySelector(".details-image"); // startbilledet
 
 // farvemenu
 const detailColors = document.querySelector(".detail-colors");
@@ -24,28 +25,28 @@ const detailNext = document.querySelector(".detail-next");
 
 
 // DETALJEMENU-FUNKTIONALITET
-// nulstiller detaljemenuen til starttilstanden
+// genanvendelig funktion, der nulstiller detaljemenuen til starttilstanden
 function resetDetails() {
 
-    detailButtons.forEach(function (button) {
+    detailButtons.forEach(function (button) { // forEach = alle
         button.classList.remove("active");
         button.setAttribute("aria-expanded", "false");
     });
 
-    detailsImage.className = "details-image";
-    detailsImage.src = "Images/produktBilleder/sageGreenFlyvende.png";
+    detailsImage.className = "details-image"; // ændrer klassen og aktiverer de aktuelle CSS regler
+    detailsImage.src = "Images/produktBilleder/sageGreenFlyvende.png"; // standardbilledet
     detailsImage.alt = "Svævende Lumina ONE i Sage Green";
 
-    // skjuler farvemenuen, lukke knappen og navigationen når details resettes
     closeDetails.hidden = true;
     detailsNavigation.hidden = true;
     detailColors.hidden = true;
 }
 
-// opdaterer navigationspilene
+// funktion med formål at finde ud af hvorvidt en detaljeknap ligger først eller sidst i rækken
 function updateNavigation(button) {
 
-    const activeIndex = Array.from(detailButtons).indexOf(button);
+    // NodeList kan ikke indexOf()
+    const activeIndex = Array.from(detailButtons).indexOf(button); // .indexOf(button) kaldes senere
 
     detailPrev.disabled = activeIndex === 0;
     detailNext.disabled = activeIndex === detailButtons.length - 1;
@@ -53,19 +54,19 @@ function updateNavigation(button) {
     detailsNavigation.hidden = false;
 }
 
-// gennemgår alle detaljeknapper med en data-image-attribut
+// gennemgår alle detaljeknapperne
 detailButtons.forEach(function (button) {
 
     button.addEventListener("click", function () {
 
-        // undersøger, om den valgte knap allerede er aktiv
+        // undersøger, om den valgte knap har klassen active
         const isActive = button.classList.contains("active");
 
         resetDetails();
 
-        if (!isActive) { // ! betyder "ikke", så hvis knappen ikke er aktiv, aktiveres den
+        if (!isActive) { // ! betyder "ikke", så hvis en knap ikke er aktiv
 
-            // aktiverer den valgte knap
+            // tilføjer klassen active og udvider tilgængeligheds info
             button.classList.add("active");
             button.setAttribute("aria-expanded", "true");
 
@@ -76,7 +77,7 @@ detailButtons.forEach(function (button) {
             closeDetails.hidden = false;
             updateNavigation(button);
 
-            // viser farvepanelet, hvis farvedetaljen er valgt
+            // viser farvepanelet, hvis farvedetalje knappen er den valgte
             if (button.dataset.imageClass === "color-image") {
                 detailColors.hidden = false;
             }
@@ -88,23 +89,25 @@ detailButtons.forEach(function (button) {
 // lukker detaljen ved klik på krydset
 closeDetails.addEventListener("click", function () {
 
+    // gemmer en reference til den knap der er aktiv
     const activeButton = document.querySelector(".detail-button.active");
 
     resetDetails();
 
+    // tilgængelighed
     if (activeButton) {
         activeButton.focus();
     }
 });
 
-// navigerer til den forrige detalje med pil
+// navigerer til den førliggende detalje med pil
 detailPrev.addEventListener("click", function () {
 
     const activeButton = document.querySelector(".detail-button.active");
     const activeIndex = Array.from(detailButtons).indexOf(activeButton);
 
     if (activeIndex > 0) {
-        detailButtons[activeIndex - 1].click(); // aktiverer forrige knap (-1)
+        detailButtons[activeIndex - 1].click(); // aktiverer førliggende knap (-1) via tidligere funktion
     }
 });
 
@@ -115,7 +118,7 @@ detailNext.addEventListener("click", function () {
     const activeIndex = Array.from(detailButtons).indexOf(activeButton);
 
     if (activeIndex >= 0 && activeIndex < detailButtons.length - 1) {
-        detailButtons[activeIndex + 1].click(); // aktiverer næste knap (+1)
+        detailButtons[activeIndex + 1].click(); // aktiverer næste knap (+1) via tidligere funktion
     }
 });
 
@@ -140,7 +143,7 @@ detailColorButtons.forEach(function (button) { // forEach gennemgår de 4 knappe
         detailColorName.textContent = button.getAttribute("aria-label");
         detailsImage.alt = "Lumina ONE i " + detailColorName.textContent;
 
-        // gemmer den valgte farve til næste åbning af farvepanelet
+        // gemmer den valgte farve, så den læses i den oprindelige åbningsfunktion
         colorDetailButton.dataset.image = button.dataset.image;
         colorDetailButton.dataset.alt = detailsImage.alt;
     });
