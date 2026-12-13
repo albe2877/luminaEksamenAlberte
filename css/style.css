@@ -1166,7 +1166,7 @@ body {
 .specifications-section details[open] .specification-icon::before { /* opretter et pseudo-element før elementets øvrige indhold */
     content: ""; /* aktiverer pseudo-elementet uden tekstindhold */
 
-    /* laver en lille streg ala minus */
+    /* laver elementet til en lille streg ala minus */
     width: 16px;
     height: 2px;
     background-color: var(--color-black);

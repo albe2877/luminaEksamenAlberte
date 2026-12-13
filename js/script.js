@@ -66,14 +66,15 @@ detailButtons.forEach(function (button) {
 
         if (!isActive) { // ! betyder "ikke", så hvis en knap ikke er aktiv
 
-            // tilføjer klassen active og udvider tilgængeligheds info
+            // tilføjer klassen active
             button.classList.add("active");
             button.setAttribute("aria-expanded", "true");
 
-            // skifter billede, alt-tekst, billedets CSS-class og viser lukke knappen og navigations pilene
+            // skifter billede, alt-tekst, billedets CSS-class
             detailsImage.src = button.dataset.image;
             detailsImage.alt = button.dataset.alt;
             detailsImage.classList.add(button.dataset.imageClass);
+
             closeDetails.hidden = false;
             updateNavigation(button);
 
@@ -202,12 +203,12 @@ reviewsTrack.prepend(lastClone); // indsætter et element som det første barn a
 let reviewIndex = 1; // 1, da 0 nu er den klonede kopi
 let isSliding = false;
 
-// rykker karrusellen
+// rykker karrusellen til start plads
 reviewsTrack.style.transition = "none";
 reviewsTrack.style.transform = "translateX(-100%)";
 
 // funktion der bevæger karrusellen i den valgte retning
-function slideReview(direction) { // direction kommer nede fra reviewPrev- og Next
+function slideReview(direction) { // direction kommer nede fra pilenes funktion reviewPrev- og Next
 
     if (isSliding) {
         return; // funktionen udføres ikke, hvis den allerede er igang
